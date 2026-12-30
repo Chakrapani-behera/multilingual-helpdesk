@@ -1,10 +1,15 @@
-
 import os
+from pathlib import Path
 
+from dotenv import load_dotenv
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, DeclarativeBase
 
-# Use the configured database URL, or SQLite locally by default.
+# Load backend/.env explicitly
+BACKEND_DIR = Path(__file__).resolve().parents[2]
+load_dotenv(BACKEND_DIR / ".env")
+
+# Use configured database URL, or SQLite locally by default.
 DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./helpdesk.db")
 
 # Explicitly use psycopg2 for PostgreSQL.
