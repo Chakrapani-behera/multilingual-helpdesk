@@ -1,0 +1,601 @@
+﻿ticket_id,customer_name,customer_email,message,language,script,category,urgency,expected_queue,is_synthetic
+SYN-0537,Sample Customer 37,customer0537@example.test,My computer files have been locked by ransomware. This is urgent.,english,latin,security,high,security,True
+SYN-0600,Sample Customer 50,customer0600@example.test,I have a general question. Please direct me to the right department.,english,latin,other,medium,general,True
+SYN-0429,Sample Customer 29,customer0429@example.test,Amar computer er file ransomware diye lock hoye geche. Eta urgent.,bangla,latin,security,high,security,True
+SYN-0425,Sample Customer 25,customer0425@example.test,Amar account e permission chara activity hocche. Ekhoni check korun.,bangla,latin,security,high,security,True
+SYN-0304,Sample Customer 04,customer0304@example.test,কেউ আমার পাসওয়ার্ড বদলে দিয়েছে এবং আমি লগইন করতে পারছি না।,bangla,bengali,security,high,security,True
+SYN-0466,Sample Customer 16,customer0466@example.test,Ami product use korar training nite chai.,bangla,latin,other,low,general,True
+SYN-0131,Sample Customer 31,customer0131@example.test,Mere mobile app ka refund abhi tak nahi aaya. Status bata dijiye.,hindi,latin,billing,medium,billing,True
+SYN-0213,Sample Customer 13,customer0213@example.test,Mera account lock ho gaya hai. Please unlock karne mein help karein.,hindi,latin,account,low,account,True
+SYN-0477,Sample Customer 27,customer0477@example.test,Apnader team er sathe jogajog korar sothik upay bolun.,bangla,latin,other,low,general,True
+SYN-0315,Sample Customer 15,customer0315@example.test,আমার অ্যাকাউন্ট লক হয়ে গেছে। আনলক করতে সাহায্য করুন।,bangla,bengali,account,medium,account,True
+SYN-0093,Sample Customer 43,customer0093@example.test,मेरा अकाउंट लॉक हो गया है। कृपया इसे अनलॉक करने में मदद करें।,hindi,devanagari,account,low,account,True
+SYN-0266,Sample Customer 16,customer0266@example.test,since Monday থেকে ড্যাশবোর্ড লোড হচ্ছে না।,bangla,bengali,technical,medium,technical,True
+SYN-0546,Sample Customer 46,customer0546@example.test,I received an unfamiliar login alert. That activity was not mine.,english,latin,security,high,security,True
+SYN-0481,Sample Customer 31,customer0481@example.test,"My payment for the premium plan was deducted, but the service is still inactive. Please check.",english,latin,billing,low,billing,True
+SYN-0236,Sample Customer 36,customer0236@example.test,Kya aap available features ki list bhej sakte hain?,hindi,latin,other,medium,general,True
+SYN-0189,Sample Customer 39,customer0189@example.test,Mere computer ki files ransomware se lock ho gayi hain. Ye urgent hai.,hindi,latin,security,high,security,True
+SYN-0440,Sample Customer 40,customer0440@example.test,Login korar somoy amar account e OTP asche na.,bangla,latin,account,high,account,True
+SYN-0397,Sample Customer 47,customer0397@example.test,App khultei bondho hoye jacche. Doya kore problem ta thik korun.,bangla,latin,technical,low,technical,True
+SYN-0541,Sample Customer 41,customer0541@example.test,I think my account has been hacked because I see an unfamiliar login.,english,latin,security,high,security,True
+SYN-0347,Sample Customer 47,customer0347@example.test,এই পরিষেবার জন্য কি কোনো ব্যবহারকারী নির্দেশিকা আছে?,bangla,bengali,other,medium,general,True
+SYN-0596,Sample Customer 46,customer0596@example.test,Could you send me a list of the available features?,english,latin,other,medium,general,True
+SYN-0426,Sample Customer 26,customer0426@example.test,"Unknown login alert peyechi, seta ami korini.",bangla,latin,security,high,security,True
+SYN-0326,Sample Customer 26,customer0326@example.test,লগইন করার সময় আমার অ্যাকাউন্টে OTP আসছে না।,bangla,bengali,account,medium,account,True
+SYN-0482,Sample Customer 32,customer0482@example.test,I received an incorrect bill for the mobile app. Please confirm the correct amount.,english,latin,billing,medium,billing,True
+SYN-0279,Sample Customer 29,customer0279@example.test,ফাইল আপলোড করার সময় ত্রুটি দেখাচ্ছে।,bangla,bengali,technical,medium,technical,True
+SYN-0420,Sample Customer 20,customer0420@example.test,"Unknown login alert peyechi, seta ami korini.",bangla,latin,security,high,security,True
+SYN-0582,Sample Customer 32,customer0582@example.test,I have a general question. Please direct me to the right department.,english,latin,other,low,general,True
+SYN-0340,Sample Customer 40,customer0340@example.test,আমি পণ্যটি ব্যবহারের প্রশিক্ষণ নিতে চাই।,bangla,bengali,other,medium,general,True
+SYN-0231,Sample Customer 31,customer0231@example.test,Mujhe aapki team se contact karne ka sahi tarika batayein.,hindi,latin,other,medium,general,True
+SYN-0060,Sample Customer 10,customer0060@example.test,मुझे संदिग्ध लॉगिन अलर्ट मिला है और यह मेरा लॉगिन नहीं था।,hindi,devanagari,security,high,security,True
+SYN-0317,Sample Customer 17,customer0317@example.test,নতুন অ্যাকাউন্ট তৈরি করার সময় যাচাই সম্পূর্ণ হচ্ছে না।,bangla,bengali,account,low,account,True
+SYN-0242,Sample Customer 42,customer0242@example.test,আমি mobile app এর জন্য ভুল বিল পেয়েছি। সঠিক পরিমাণ জানাবেন?,bangla,bengali,billing,medium,billing,True
+SYN-0305,Sample Customer 05,customer0305@example.test,আমার অ্যাকাউন্টে অনুমতি ছাড়া কাজ হচ্ছে। এখনই পরীক্ষা করুন।,bangla,bengali,security,high,security,True
+SYN-0254,Sample Customer 04,customer0254@example.test,আমি mobile app এর জন্য ভুল বিল পেয়েছি। সঠিক পরিমাণ জানাবেন?,bangla,bengali,billing,medium,billing,True
+SYN-0013,Sample Customer 13,customer0013@example.test,"मेरे premium plan का भुगतान कट गया है, लेकिन सेवा अभी तक चालू नहीं हुई। कृपया जाँच करें।",hindi,devanagari,billing,low,billing,True
+SYN-0372,Sample Customer 22,customer0372@example.test,Bill e extra charge jog hoyeche. Er karon bujhiye bolun.,bangla,latin,billing,high,billing,True
+SYN-0346,Sample Customer 46,customer0346@example.test,আমি পণ্যটি ব্যবহারের প্রশিক্ষণ নিতে চাই।,bangla,bengali,other,low,general,True
+SYN-0488,Sample Customer 38,customer0488@example.test,I received an incorrect bill for the mobile app. Please confirm the correct amount.,english,latin,billing,high,billing,True
+SYN-0445,Sample Customer 45,customer0445@example.test,Ami password reset korte parchhi na.,bangla,latin,account,low,account,True
+SYN-0022,Sample Customer 22,customer0022@example.test,मेरे खाते से दो बार पैसे कटे हैं। कृपया एक भुगतान वापस करें।,hindi,devanagari,billing,medium,billing,True
+SYN-0139,Sample Customer 39,customer0139@example.test,"Mere premium plan ka payment cut gaya hai, lekin service abhi tak chalu nahi hui. Please check karein.",hindi,latin,billing,medium,billing,True
+SYN-0436,Sample Customer 36,customer0436@example.test,Ami amar registered email address change korte chai.,bangla,latin,account,high,account,True
+SYN-0089,Sample Customer 39,customer0089@example.test,नया खाता बनाते समय सत्यापन पूरा नहीं हो रहा है।,hindi,devanagari,account,low,account,True
+SYN-0424,Sample Customer 24,customer0424@example.test,"Keu amar password change kore diyeche, ami login korte parchhi na.",bangla,latin,security,high,security,True
+SYN-0252,Sample Customer 02,customer0252@example.test,বিলে অতিরিক্ত চার্জ যোগ হয়েছে। এর কারণ বুঝিয়ে বলুন।,bangla,bengali,billing,high,billing,True
+SYN-0146,Sample Customer 46,customer0146@example.test,Dashboard since Monday se load nahi ho raha hai.,hindi,latin,technical,medium,technical,True
+SYN-0133,Sample Customer 33,customer0133@example.test,"Mere premium plan ka payment cut gaya hai, lekin service abhi tak chalu nahi hui. Please check karein.",hindi,latin,billing,low,billing,True
+SYN-0330,Sample Customer 30,customer0330@example.test,আমি আমার ব্যবহারকারীর নাম ভুলে গেছি। কীভাবে ফিরে পাব?,bangla,bengali,account,medium,account,True
+SYN-0316,Sample Customer 16,customer0316@example.test,আমি আমার নিবন্ধিত ইমেল ঠিকানা বদলাতে চাই।,bangla,bengali,account,high,account,True
+SYN-0308,Sample Customer 08,customer0308@example.test,অজানা কেউ আমার অ্যাকাউন্টে ঢুকেছে। দয়া করে এখনই নিরাপত্তা দলে পাঠান।,bangla,bengali,security,high,security,True
+SYN-0437,Sample Customer 37,customer0437@example.test,Notun account create korar somoy verification complete hocche na.,bangla,latin,account,low,account,True
+SYN-0241,Sample Customer 41,customer0241@example.test,"আমার premium plan এর টাকা কেটে নেওয়া হয়েছে, কিন্তু পরিষেবা চালু হয়নি। দয়া করে দেখুন।",bangla,bengali,billing,low,billing,True
+SYN-0418,Sample Customer 18,customer0418@example.test,"Keu amar password change kore diyeche, ami login korte parchhi na.",bangla,latin,security,high,security,True
+SYN-0298,Sample Customer 48,customer0298@example.test,কেউ আমার পাসওয়ার্ড বদলে দিয়েছে এবং আমি লগইন করতে পারছি না।,bangla,bengali,security,high,security,True
+SYN-0183,Sample Customer 33,customer0183@example.test,Mere computer ki files ransomware se lock ho gayi hain. Ye urgent hai.,hindi,latin,security,high,security,True
+SYN-0219,Sample Customer 19,customer0219@example.test,Mujhe aapki team se contact karne ka sahi tarika batayein.,hindi,latin,other,medium,general,True
+SYN-0413,Sample Customer 13,customer0413@example.test,Amar account e permission chara activity hocche. Ekhoni check korun.,bangla,latin,security,high,security,True
+SYN-0294,Sample Customer 44,customer0294@example.test,"অচেনা লগইনের সতর্কতা পেয়েছি, সেটি আমি করিনি।",bangla,bengali,security,high,security,True
+SYN-0084,Sample Customer 34,customer0084@example.test,मैं अपना यूज़रनेम भूल गया हूँ। उसे वापस पाने का तरीका बताएं।,hindi,devanagari,account,high,account,True
+SYN-0384,Sample Customer 34,customer0384@example.test,Bill e extra charge jog hoyeche. Er karon bujhiye bolun.,bangla,latin,billing,high,billing,True
+SYN-0320,Sample Customer 20,customer0320@example.test,লগইন করার সময় আমার অ্যাকাউন্টে OTP আসছে না।,bangla,bengali,account,high,account,True
+SYN-0555,Sample Customer 05,customer0555@example.test,My account is locked. Please help me unlock it.,english,latin,account,medium,account,True
+SYN-0119,Sample Customer 19,customer0119@example.test,क्या इस सेवा के लिए कोई उपयोगकर्ता गाइड उपलब्ध है?,hindi,devanagari,other,medium,general,True
+SYN-0395,Sample Customer 45,customer0395@example.test,Notun update dewar por app kaj korche na.,bangla,latin,technical,medium,technical,True
+SYN-0505,Sample Customer 05,customer0505@example.test,The app crashes as soon as I open it. Please investigate.,english,latin,technical,low,technical,True
+SYN-0187,Sample Customer 37,customer0187@example.test,Mujhe lagta hai mera account hack ho gaya hai. Unknown login dikha hai.,hindi,latin,security,high,security,True
+SYN-0076,Sample Customer 26,customer0076@example.test,मैं अपना रजिस्टर्ड ईमेल पता बदलना चाहता हूँ।,hindi,devanagari,account,high,account,True
+SYN-0379,Sample Customer 29,customer0379@example.test,"Amar premium plan er taka kete neowa hoyeche, kintu service chalu hoyni. Doya kore dekhun.",bangla,latin,billing,medium,billing,True
+SYN-0117,Sample Customer 17,customer0117@example.test,मुझे आपकी टीम से संपर्क करने का सही तरीका बताएं।,hindi,devanagari,other,low,general,True
+SYN-0515,Sample Customer 15,customer0515@example.test,The app stopped working after I installed the latest update.,english,latin,technical,medium,technical,True
+SYN-0580,Sample Customer 30,customer0580@example.test,I would like training on how to use the product.,english,latin,other,medium,general,True
+SYN-0565,Sample Customer 15,customer0565@example.test,I cannot reset my password. Please help me regain access.,english,latin,account,low,account,True
+SYN-0564,Sample Customer 14,customer0564@example.test,I forgot my username. How can I recover it?,english,latin,account,high,account,True
+SYN-0553,Sample Customer 03,customer0553@example.test,I cannot reset my password. Please help me regain access.,english,latin,account,low,account,True
+SYN-0336,Sample Customer 36,customer0336@example.test,আমি আমার ব্যবহারকারীর নাম ভুলে গেছি। কীভাবে ফিরে পাব?,bangla,bengali,account,high,account,True
+SYN-0463,Sample Customer 13,customer0463@example.test,Apnader service somporke kichu information jante chai.,bangla,latin,other,medium,general,True
+SYN-0434,Sample Customer 34,customer0434@example.test,Login korar somoy amar account e OTP asche na.,bangla,latin,account,medium,account,True
+SYN-0208,Sample Customer 08,customer0208@example.test,Main apna registered email address change karna chahta hoon.,hindi,latin,account,high,account,True
+SYN-0255,Sample Customer 05,customer0255@example.test,"আমি yesterday পেমেন্ট করেছি, কিন্তু রসিদ পাইনি।",bangla,bengali,billing,medium,billing,True
+SYN-0202,Sample Customer 02,customer0202@example.test,Main apna registered email address change karna chahta hoon.,hindi,latin,account,medium,account,True
+SYN-0180,Sample Customer 30,customer0180@example.test,"Mujhe suspicious login alert mila, aur woh login mera nahi tha.",hindi,latin,security,high,security,True
+SYN-0016,Sample Customer 16,customer0016@example.test,मेरे खाते से दो बार पैसे कटे हैं। कृपया एक भुगतान वापस करें।,hindi,devanagari,billing,high,billing,True
+SYN-0107,Sample Customer 07,customer0107@example.test,क्या इस सेवा के लिए कोई उपयोगकर्ता गाइड उपलब्ध है?,hindi,devanagari,other,medium,general,True
+SYN-0549,Sample Customer 49,customer0549@example.test,My computer files have been locked by ransomware. This is urgent.,english,latin,security,high,security,True
+SYN-0557,Sample Customer 07,customer0557@example.test,Account verification does not complete when I try to register.,english,latin,account,low,account,True
+SYN-0097,Sample Customer 47,customer0097@example.test,आपकी सेवा के बारे में कुछ जानकारी चाहिए।,hindi,devanagari,other,low,general,True
+SYN-0009,Sample Customer 09,customer0009@example.test,"मैंने yesterday भुगतान किया था, लेकिन रसीद नहीं मिली।",hindi,devanagari,billing,low,billing,True
+SYN-0280,Sample Customer 30,customer0280@example.test,ওয়েবসাইট খুব ধীরে চলছে এবং পেজ খুলছে না।,bangla,bengali,technical,high,technical,True
+SYN-0495,Sample Customer 45,customer0495@example.test,"I made a payment yesterday, but I have not received a receipt.",english,latin,billing,medium,billing,True
+SYN-0496,Sample Customer 46,customer0496@example.test,My account was charged twice. Please refund one of the payments.,english,latin,billing,high,billing,True
+SYN-0295,Sample Customer 45,customer0295@example.test,আমার মনে হচ্ছে অ্যাকাউন্ট হ্যাক হয়েছে। অচেনা লগইন দেখতে পাচ্ছি।,bangla,bengali,security,high,security,True
+SYN-0313,Sample Customer 13,customer0313@example.test,আমি পাসওয়ার্ড রিসেট করতে পারছি না।,bangla,bengali,account,low,account,True
+SYN-0421,Sample Customer 21,customer0421@example.test,Amar mone hocche account hack hoyeche. Unknown login dekhte pachhi.,bangla,latin,security,high,security,True
+SYN-0067,Sample Customer 17,customer0067@example.test,मुझे लगता है कि मेरा अकाउंट हैक हो गया है। मैंने अनजान लॉगिन देखा है।,hindi,devanagari,security,high,security,True
+SYN-0480,Sample Customer 30,customer0480@example.test,"Amar kichu general information dorkar, right department e pathan.",bangla,latin,other,medium,general,True
+SYN-0461,Sample Customer 11,customer0461@example.test,Ei service er jonno kono user guide ache?,bangla,latin,other,low,general,True
+SYN-0199,Sample Customer 49,customer0199@example.test,Main apna password reset nahi kar pa raha hoon.,hindi,latin,account,medium,account,True
+SYN-0532,Sample Customer 32,customer0532@example.test,Someone changed my password without permission and I cannot sign in.,english,latin,security,high,security,True
+SYN-0172,Sample Customer 22,customer0172@example.test,Kisi ne mera password change kar diya hai aur main login nahi kar pa raha.,hindi,latin,security,high,security,True
+SYN-0493,Sample Customer 43,customer0493@example.test,"My payment for the premium plan was deducted, but the service is still inactive. Please check.",english,latin,billing,low,billing,True
+SYN-0536,Sample Customer 36,customer0536@example.test,An unknown person accessed my account. Please alert the security team immediately.,english,latin,security,high,security,True
+SYN-0453,Sample Customer 03,customer0453@example.test,Amar account lock hoye geche. Unlock korte help korun.,bangla,latin,account,low,account,True
+SYN-0120,Sample Customer 20,customer0120@example.test,"मुझे एक सामान्य जानकारी चाहिए, कृपया सही विभाग से जोड़ें।",hindi,devanagari,other,medium,general,True
+SYN-0410,Sample Customer 10,customer0410@example.test,Unknown keu amar account e dhukechhe. Please ekhoni security team e pathan.,bangla,latin,security,high,security,True
+SYN-0377,Sample Customer 27,customer0377@example.test,Amar mobile app er refund ekhono asheni. Status janaben?,bangla,latin,billing,low,billing,True
+SYN-0173,Sample Customer 23,customer0173@example.test,Mere account se bina permission activity ho rahi hai. Please turant check karein.,hindi,latin,security,high,security,True
+SYN-0148,Sample Customer 48,customer0148@example.test,Website bahut slow chal rahi hai aur page open nahi hota.,hindi,latin,technical,high,technical,True
+SYN-0101,Sample Customer 01,customer0101@example.test,क्या इस सेवा के लिए कोई उपयोगकर्ता गाइड उपलब्ध है?,hindi,devanagari,other,low,general,True
+SYN-0169,Sample Customer 19,customer0169@example.test,Mujhe lagta hai mera account hack ho gaya hai. Unknown login dikha hai.,hindi,latin,security,high,security,True
+SYN-0561,Sample Customer 11,customer0561@example.test,My account is locked. Please help me unlock it.,english,latin,account,low,account,True
+SYN-0341,Sample Customer 41,customer0341@example.test,এই পরিষেবার জন্য কি কোনো ব্যবহারকারী নির্দেশিকা আছে?,bangla,bengali,other,low,general,True
+SYN-0587,Sample Customer 37,customer0587@example.test,Is there a user guide available for this service?,english,latin,other,medium,general,True
+SYN-0201,Sample Customer 01,customer0201@example.test,Mera account lock ho gaya hai. Please unlock karne mein help karein.,hindi,latin,account,low,account,True
+SYN-0452,Sample Customer 02,customer0452@example.test,Login korar somoy amar account e OTP asche na.,bangla,latin,account,high,account,True
+SYN-0141,Sample Customer 41,customer0141@example.test,"Maine yesterday payment kiya tha, lekin receipt nahi mili.",hindi,latin,billing,low,billing,True
+SYN-0075,Sample Customer 25,customer0075@example.test,मेरा अकाउंट लॉक हो गया है। कृपया इसे अनलॉक करने में मदद करें।,hindi,devanagari,account,medium,account,True
+SYN-0023,Sample Customer 23,customer0023@example.test,मेरे mobile app का रिफंड अभी तक नहीं आया है। इसकी स्थिति बताएं।,hindi,devanagari,billing,medium,billing,True
+SYN-0193,Sample Customer 43,customer0193@example.test,Main apna password reset nahi kar pa raha hoon.,hindi,latin,account,low,account,True
+SYN-0325,Sample Customer 25,customer0325@example.test,আমি পাসওয়ার্ড রিসেট করতে পারছি না।,bangla,bengali,account,low,account,True
+SYN-0015,Sample Customer 15,customer0015@example.test,"मैंने yesterday भुगतान किया था, लेकिन रसीद नहीं मिली।",hindi,devanagari,billing,medium,billing,True
+SYN-0417,Sample Customer 17,customer0417@example.test,Amar computer er file ransomware diye lock hoye geche. Eta urgent.,bangla,latin,security,high,security,True
+SYN-0259,Sample Customer 09,customer0259@example.test,"আমার premium plan এর টাকা কেটে নেওয়া হয়েছে, কিন্তু পরিষেবা চালু হয়নি। দয়া করে দেখুন।",bangla,bengali,billing,medium,billing,True
+SYN-0043,Sample Customer 43,customer0043@example.test,ऐप खोलते ही बंद हो जाता है। कृपया इस समस्या को ठीक करें।,hindi,devanagari,technical,medium,technical,True
+SYN-0149,Sample Customer 49,customer0149@example.test,New update install karne ke baad app kaam nahi kar raha.,hindi,latin,technical,low,technical,True
+SYN-0108,Sample Customer 08,customer0108@example.test,"मुझे एक सामान्य जानकारी चाहिए, कृपया सही विभाग से जोड़ें।",hindi,devanagari,other,medium,general,True
+SYN-0263,Sample Customer 13,customer0263@example.test,আমার mobile app এর রিফান্ড এখনও আসেনি। অবস্থা জানাবেন?,bangla,bengali,billing,medium,billing,True
+SYN-0087,Sample Customer 37,customer0087@example.test,मेरा अकाउंट लॉक हो गया है। कृपया इसे अनलॉक करने में मदद करें।,hindi,devanagari,account,medium,account,True
+SYN-0270,Sample Customer 20,customer0270@example.test,রিপোর্ট ডাউনলোড করলে খালি ফাইল পাচ্ছি। সাহায্য করুন।,bangla,bengali,technical,medium,technical,True
+SYN-0179,Sample Customer 29,customer0179@example.test,Mere account se bina permission activity ho rahi hai. Please turant check karein.,hindi,latin,security,high,security,True
+SYN-0132,Sample Customer 32,customer0132@example.test,Bill mein extra charge add hua hai. Kripya reason samjha dijiye.,hindi,latin,billing,high,billing,True
+SYN-0563,Sample Customer 13,customer0563@example.test,Account verification does not complete when I try to register.,english,latin,account,medium,account,True
+SYN-0464,Sample Customer 14,customer0464@example.test,Available feature gulor list pathate parben?,bangla,latin,other,medium,general,True
+SYN-0444,Sample Customer 44,customer0444@example.test,Ami username bhule gechi. Ki kore recover korbo?,bangla,latin,account,high,account,True
+SYN-0396,Sample Customer 46,customer0396@example.test,Report download korle blank file pachhi. Help korun.,bangla,latin,technical,high,technical,True
+SYN-0473,Sample Customer 23,customer0473@example.test,Ei service er jonno kono user guide ache?,bangla,latin,other,low,general,True
+SYN-0447,Sample Customer 47,customer0447@example.test,Amar account lock hoye geche. Unlock korte help korun.,bangla,latin,account,medium,account,True
+SYN-0427,Sample Customer 27,customer0427@example.test,Amar mone hocche account hack hoyeche. Unknown login dekhte pachhi.,bangla,latin,security,high,security,True
+SYN-0560,Sample Customer 10,customer0560@example.test,I am not receiving the OTP when I try to sign in.,english,latin,account,high,account,True
+SYN-0503,Sample Customer 03,customer0503@example.test,My refund for the mobile app has not arrived yet. Can you check its status?,english,latin,billing,medium,billing,True
+SYN-0287,Sample Customer 37,customer0287@example.test,নতুন আপডেট দেওয়ার পর অ্যাপ কাজ করছে না।,bangla,bengali,technical,medium,technical,True
+SYN-0456,Sample Customer 06,customer0456@example.test,Ami username bhule gechi. Ki kore recover korbo?,bangla,latin,account,high,account,True
+SYN-0052,Sample Customer 02,customer0052@example.test,किसी ने मेरा पासवर्ड बदल दिया है और मैं लॉगिन नहीं कर पा रहा हूँ।,hindi,devanagari,security,high,security,True
+SYN-0491,Sample Customer 41,customer0491@example.test,My refund for the mobile app has not arrived yet. Can you check its status?,english,latin,billing,medium,billing,True
+SYN-0318,Sample Customer 18,customer0318@example.test,আমি আমার ব্যবহারকারীর নাম ভুলে গেছি। কীভাবে ফিরে পাব?,bangla,bengali,account,medium,account,True
+SYN-0178,Sample Customer 28,customer0178@example.test,Kisi ne mera password change kar diya hai aur main login nahi kar pa raha.,hindi,latin,security,high,security,True
+SYN-0356,Sample Customer 06,customer0356@example.test,উপলব্ধ সুবিধাগুলির তালিকা পাঠাতে পারবেন?,bangla,bengali,other,medium,general,True
+SYN-0585,Sample Customer 35,customer0585@example.test,Please tell me the correct way to contact your support team.,english,latin,other,low,general,True
+SYN-0238,Sample Customer 38,customer0238@example.test,Main product use karne ki training lena chahta hoon.,hindi,latin,other,low,general,True
+SYN-0069,Sample Customer 19,customer0069@example.test,मेरे कंप्यूटर की फाइलें ransomware से लॉक हो गई हैं। यह बहुत जरूरी है।,hindi,devanagari,security,high,security,True
+SYN-0165,Sample Customer 15,customer0165@example.test,File upload karte waqt mujhe error mil raha hai.,hindi,latin,technical,low,technical,True
+SYN-0212,Sample Customer 12,customer0212@example.test,Mere account mein login karte waqt OTP nahi aa raha hai.,hindi,latin,account,high,account,True
+SYN-0194,Sample Customer 44,customer0194@example.test,Mere account mein login karte waqt OTP nahi aa raha hai.,hindi,latin,account,medium,account,True
+SYN-0156,Sample Customer 06,customer0156@example.test,Report download karne par blank file milti hai. Help karein.,hindi,latin,technical,high,technical,True
+SYN-0576,Sample Customer 26,customer0576@example.test,I forgot my username. How can I recover it?,english,latin,account,high,account,True
+SYN-0106,Sample Customer 06,customer0106@example.test,मैं उत्पाद के उपयोग का प्रशिक्षण लेना चाहता हूँ।,hindi,devanagari,other,low,general,True
+SYN-0046,Sample Customer 46,customer0046@example.test,वेबसाइट बहुत धीमी चल रही है और पेज खुलने में समय लगता है।,hindi,devanagari,technical,medium,technical,True
+SYN-0190,Sample Customer 40,customer0190@example.test,Kisi ne mera password change kar diya hai aur main login nahi kar pa raha.,hindi,latin,security,high,security,True
+SYN-0061,Sample Customer 11,customer0061@example.test,मुझे लगता है कि मेरा अकाउंट हैक हो गया है। मैंने अनजान लॉगिन देखा है।,hindi,devanagari,security,high,security,True
+SYN-0404,Sample Customer 04,customer0404@example.test,since Monday theke dashboard load hocche na.,bangla,latin,technical,high,technical,True
+SYN-0159,Sample Customer 09,customer0159@example.test,File upload karte waqt mujhe error mil raha hai.,hindi,latin,technical,medium,technical,True
+SYN-0267,Sample Customer 17,customer0267@example.test,ফাইল আপলোড করার সময় ত্রুটি দেখাচ্ছে।,bangla,bengali,technical,medium,technical,True
+SYN-0185,Sample Customer 35,customer0185@example.test,Mere account se bina permission activity ho rahi hai. Please turant check karein.,hindi,latin,security,high,security,True
+SYN-0091,Sample Customer 41,customer0091@example.test,मैं अपना पासवर्ड रीसेट नहीं कर पा रहा हूँ।,hindi,devanagari,account,medium,account,True
+SYN-0222,Sample Customer 22,customer0222@example.test,"Mujhe general information chahiye, please right department se connect karein.",hindi,latin,other,low,general,True
+SYN-0064,Sample Customer 14,customer0064@example.test,किसी ने मेरा पासवर्ड बदल दिया है और मैं लॉगिन नहीं कर पा रहा हूँ।,hindi,devanagari,security,high,security,True
+SYN-0392,Sample Customer 42,customer0392@example.test,since Monday theke dashboard load hocche na.,bangla,latin,technical,high,technical,True
+SYN-0450,Sample Customer 50,customer0450@example.test,Ami username bhule gechi. Ki kore recover korbo?,bangla,latin,account,medium,account,True
+SYN-0489,Sample Customer 39,customer0489@example.test,"I made a payment yesterday, but I have not received a receipt.",english,latin,billing,low,billing,True
+SYN-0327,Sample Customer 27,customer0327@example.test,আমার অ্যাকাউন্ট লক হয়ে গেছে। আনলক করতে সাহায্য করুন।,bangla,bengali,account,medium,account,True
+SYN-0439,Sample Customer 39,customer0439@example.test,Ami password reset korte parchhi na.,bangla,latin,account,medium,account,True
+SYN-0381,Sample Customer 31,customer0381@example.test,"Ami yesterday payment korechi, kintu receipt paini.",bangla,latin,billing,low,billing,True
+SYN-0506,Sample Customer 06,customer0506@example.test,The dashboard has not loaded since Monday.,english,latin,technical,medium,technical,True
+SYN-0111,Sample Customer 11,customer0111@example.test,मुझे आपकी टीम से संपर्क करने का सही तरीका बताएं।,hindi,devanagari,other,medium,general,True
+SYN-0286,Sample Customer 36,customer0286@example.test,ওয়েবসাইট খুব ধীরে চলছে এবং পেজ খুলছে না।,bangla,bengali,technical,medium,technical,True
+SYN-0188,Sample Customer 38,customer0188@example.test,Kisi unknown person ne mere account mein login kiya hai. Please security team ko abhi bhejein.,hindi,latin,security,high,security,True
+SYN-0150,Sample Customer 50,customer0150@example.test,Report download karne par blank file milti hai. Help karein.,hindi,latin,technical,medium,technical,True
+SYN-0362,Sample Customer 12,customer0362@example.test,Ami mobile app er jonno bhul bill peyechi. Sothik amount janaben?,bangla,latin,billing,medium,billing,True
+SYN-0428,Sample Customer 28,customer0428@example.test,Unknown keu amar account e dhukechhe. Please ekhoni security team e pathan.,bangla,latin,security,high,security,True
+SYN-0256,Sample Customer 06,customer0256@example.test,আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে। একটি পেমেন্ট ফেরত দিন।,bangla,bengali,billing,high,billing,True
+SYN-0519,Sample Customer 19,customer0519@example.test,I receive an error whenever I try to upload a file.,english,latin,technical,medium,technical,True
+SYN-0177,Sample Customer 27,customer0177@example.test,Mere computer ki files ransomware se lock ho gayi hain. Ye urgent hai.,hindi,latin,security,high,security,True
+SYN-0020,Sample Customer 20,customer0020@example.test,मुझे mobile app के लिए गलत बिल मिला है। सही राशि बताने में मदद करें।,hindi,devanagari,billing,high,billing,True
+SYN-0029,Sample Customer 29,customer0029@example.test,नया अपडेट इंस्टॉल करने के बाद ऐप काम नहीं कर रहा है।,hindi,devanagari,technical,low,technical,True
+SYN-0228,Sample Customer 28,customer0228@example.test,"Mujhe general information chahiye, please right department se connect karein.",hindi,latin,other,medium,general,True
+SYN-0144,Sample Customer 44,customer0144@example.test,Bill mein extra charge add hua hai. Kripya reason samjha dijiye.,hindi,latin,billing,high,billing,True
+SYN-0310,Sample Customer 10,customer0310@example.test,কেউ আমার পাসওয়ার্ড বদলে দিয়েছে এবং আমি লগইন করতে পারছি না।,bangla,bengali,security,high,security,True
+SYN-0581,Sample Customer 31,customer0581@example.test,Is there a user guide available for this service?,english,latin,other,low,general,True
+SYN-0216,Sample Customer 16,customer0216@example.test,Main apna username bhool gaya hoon. Recover kaise karun?,hindi,latin,account,high,account,True
+SYN-0114,Sample Customer 14,customer0114@example.test,"मुझे एक सामान्य जानकारी चाहिए, कृपया सही विभाग से जोड़ें।",hindi,devanagari,other,low,general,True
+SYN-0502,Sample Customer 02,customer0502@example.test,My account was charged twice. Please refund one of the payments.,english,latin,billing,medium,billing,True
+SYN-0412,Sample Customer 12,customer0412@example.test,"Keu amar password change kore diyeche, ami login korte parchhi na.",bangla,latin,security,high,security,True
+SYN-0583,Sample Customer 33,customer0583@example.test,I would like some general information about your service.,english,latin,other,medium,general,True
+SYN-0403,Sample Customer 03,customer0403@example.test,App khultei bondho hoye jacche. Doya kore problem ta thik korun.,bangla,latin,technical,medium,technical,True
+SYN-0314,Sample Customer 14,customer0314@example.test,লগইন করার সময় আমার অ্যাকাউন্টে OTP আসছে না।,bangla,bengali,account,medium,account,True
+SYN-0432,Sample Customer 32,customer0432@example.test,"Unknown login alert peyechi, seta ami korini.",bangla,latin,security,high,security,True
+SYN-0012,Sample Customer 12,customer0012@example.test,बिल में अतिरिक्त शुल्क जोड़ा गया है। कृपया इसका कारण समझाएं।,hindi,devanagari,billing,high,billing,True
+SYN-0498,Sample Customer 48,customer0498@example.test,There is an extra charge on my invoice. Please explain why.,english,latin,billing,medium,billing,True
+SYN-0401,Sample Customer 01,customer0401@example.test,Notun update dewar por app kaj korche na.,bangla,latin,technical,low,technical,True
+SYN-0309,Sample Customer 09,customer0309@example.test,আমার কম্পিউটারের ফাইল ransomware দিয়ে লক হয়ে গেছে। এটি জরুরি।,bangla,bengali,security,high,security,True
+SYN-0024,Sample Customer 24,customer0024@example.test,बिल में अतिरिक्त शुल्क जोड़ा गया है। कृपया इसका कारण समझाएं।,hindi,devanagari,billing,high,billing,True
+SYN-0014,Sample Customer 14,customer0014@example.test,मुझे mobile app के लिए गलत बिल मिला है। सही राशि बताने में मदद करें।,hindi,devanagari,billing,medium,billing,True
+SYN-0523,Sample Customer 23,customer0523@example.test,The app crashes as soon as I open it. Please investigate.,english,latin,technical,medium,technical,True
+SYN-0126,Sample Customer 26,customer0126@example.test,Bill mein extra charge add hua hai. Kripya reason samjha dijiye.,hindi,latin,billing,medium,billing,True
+SYN-0475,Sample Customer 25,customer0475@example.test,Apnader service somporke kichu information jante chai.,bangla,latin,other,medium,general,True
+SYN-0504,Sample Customer 04,customer0504@example.test,There is an extra charge on my invoice. Please explain why.,english,latin,billing,high,billing,True
+SYN-0163,Sample Customer 13,customer0163@example.test,App open karte hi crash ho jata hai. Please issue fix karein.,hindi,latin,technical,medium,technical,True
+SYN-0535,Sample Customer 35,customer0535@example.test,I think my account has been hacked because I see an unfamiliar login.,english,latin,security,high,security,True
+SYN-0053,Sample Customer 03,customer0053@example.test,मेरे खाते से बिना अनुमति के गतिविधि हो रही है। तुरंत जाँच करें।,hindi,devanagari,security,high,security,True
+SYN-0088,Sample Customer 38,customer0088@example.test,मैं अपना रजिस्टर्ड ईमेल पता बदलना चाहता हूँ।,hindi,devanagari,account,high,account,True
+SYN-0184,Sample Customer 34,customer0184@example.test,Kisi ne mera password change kar diya hai aur main login nahi kar pa raha.,hindi,latin,security,high,security,True
+SYN-0054,Sample Customer 04,customer0054@example.test,मुझे संदिग्ध लॉगिन अलर्ट मिला है और यह मेरा लॉगिन नहीं था।,hindi,devanagari,security,high,security,True
+SYN-0155,Sample Customer 05,customer0155@example.test,New update install karne ke baad app kaam nahi kar raha.,hindi,latin,technical,medium,technical,True
+SYN-0246,Sample Customer 46,customer0246@example.test,বিলে অতিরিক্ত চার্জ যোগ হয়েছে। এর কারণ বুঝিয়ে বলুন।,bangla,bengali,billing,medium,billing,True
+SYN-0070,Sample Customer 20,customer0070@example.test,किसी ने मेरा पासवर्ड बदल दिया है और मैं लॉगिन नहीं कर पा रहा हूँ।,hindi,devanagari,security,high,security,True
+SYN-0040,Sample Customer 40,customer0040@example.test,वेबसाइट बहुत धीमी चल रही है और पेज खुलने में समय लगता है।,hindi,devanagari,technical,high,technical,True
+SYN-0531,Sample Customer 31,customer0531@example.test,My computer files have been locked by ransomware. This is urgent.,english,latin,security,high,security,True
+SYN-0191,Sample Customer 41,customer0191@example.test,Mere account se bina permission activity ho rahi hai. Please turant check karein.,hindi,latin,security,high,security,True
+SYN-0342,Sample Customer 42,customer0342@example.test,"আমার সাধারণ কিছু তথ্য দরকার, সঠিক বিভাগে পাঠান।",bangla,bengali,other,low,general,True
+SYN-0283,Sample Customer 33,customer0283@example.test,অ্যাপ খুললেই বন্ধ হয়ে যাচ্ছে। দয়া করে সমস্যাটি ঠিক করুন।,bangla,bengali,technical,medium,technical,True
+SYN-0248,Sample Customer 48,customer0248@example.test,আমি mobile app এর জন্য ভুল বিল পেয়েছি। সঠিক পরিমাণ জানাবেন?,bangla,bengali,billing,high,billing,True
+SYN-0292,Sample Customer 42,customer0292@example.test,কেউ আমার পাসওয়ার্ড বদলে দিয়েছে এবং আমি লগইন করতে পারছি না।,bangla,bengali,security,high,security,True
+SYN-0027,Sample Customer 27,customer0027@example.test,मुझे फाइल अपलोड करते समय त्रुटि मिल रही है।,hindi,devanagari,technical,medium,technical,True
+SYN-0367,Sample Customer 17,customer0367@example.test,"Amar premium plan er taka kete neowa hoyeche, kintu service chalu hoyni. Doya kore dekhun.",bangla,latin,billing,medium,billing,True
+SYN-0077,Sample Customer 27,customer0077@example.test,नया खाता बनाते समय सत्यापन पूरा नहीं हो रहा है।,hindi,devanagari,account,low,account,True
+SYN-0142,Sample Customer 42,customer0142@example.test,Mere account se do baar paise cut hue hain. Please ek payment refund karein.,hindi,latin,billing,medium,billing,True
+SYN-0210,Sample Customer 10,customer0210@example.test,Main apna username bhool gaya hoon. Recover kaise karun?,hindi,latin,account,medium,account,True
+SYN-0171,Sample Customer 21,customer0171@example.test,Mere computer ki files ransomware se lock ho gayi hain. Ye urgent hai.,hindi,latin,security,high,security,True
+SYN-0003,Sample Customer 03,customer0003@example.test,"मैंने yesterday भुगतान किया था, लेकिन रसीद नहीं मिली।",hindi,devanagari,billing,medium,billing,True
+SYN-0365,Sample Customer 15,customer0365@example.test,Amar mobile app er refund ekhono asheni. Status janaben?,bangla,latin,billing,low,billing,True
+SYN-0533,Sample Customer 33,customer0533@example.test,There is unauthorized activity on my account. Please investigate immediately.,english,latin,security,high,security,True
+SYN-0508,Sample Customer 08,customer0508@example.test,The website is extremely slow and pages are not opening.,english,latin,technical,high,technical,True
+SYN-0157,Sample Customer 07,customer0157@example.test,App open karte hi crash ho jata hai. Please issue fix karein.,hindi,latin,technical,low,technical,True
+SYN-0078,Sample Customer 28,customer0078@example.test,मैं अपना यूज़रनेम भूल गया हूँ। उसे वापस पाने का तरीका बताएं।,hindi,devanagari,account,medium,account,True
+SYN-0181,Sample Customer 31,customer0181@example.test,Mujhe lagta hai mera account hack ho gaya hai. Unknown login dikha hai.,hindi,latin,security,high,security,True
+SYN-0140,Sample Customer 40,customer0140@example.test,Mujhe mobile app ke liye galat bill mila hai. Sahi amount batane mein help karein.,hindi,latin,billing,high,billing,True
+SYN-0214,Sample Customer 14,customer0214@example.test,Main apna registered email address change karna chahta hoon.,hindi,latin,account,medium,account,True
+SYN-0376,Sample Customer 26,customer0376@example.test,Amar account theke duibar taka keteche. Ekta payment refund korun.,bangla,latin,billing,high,billing,True
+SYN-0419,Sample Customer 19,customer0419@example.test,Amar account e permission chara activity hocche. Ekhoni check korun.,bangla,latin,security,high,security,True
+SYN-0073,Sample Customer 23,customer0073@example.test,मैं अपना पासवर्ड रीसेट नहीं कर पा रहा हूँ।,hindi,devanagari,account,low,account,True
+SYN-0567,Sample Customer 17,customer0567@example.test,My account is locked. Please help me unlock it.,english,latin,account,medium,account,True
+SYN-0063,Sample Customer 13,customer0063@example.test,मेरे कंप्यूटर की फाइलें ransomware से लॉक हो गई हैं। यह बहुत जरूरी है।,hindi,devanagari,security,high,security,True
+SYN-0408,Sample Customer 08,customer0408@example.test,Report download korle blank file pachhi. Help korun.,bangla,latin,technical,high,technical,True
+SYN-0018,Sample Customer 18,customer0018@example.test,बिल में अतिरिक्त शुल्क जोड़ा गया है। कृपया इसका कारण समझाएं।,hindi,devanagari,billing,medium,billing,True
+SYN-0579,Sample Customer 29,customer0579@example.test,Please tell me the correct way to contact your support team.,english,latin,other,medium,general,True
+SYN-0592,Sample Customer 42,customer0592@example.test,I would like training on how to use the product.,english,latin,other,medium,general,True
+SYN-0547,Sample Customer 47,customer0547@example.test,I think my account has been hacked because I see an unfamiliar login.,english,latin,security,high,security,True
+SYN-0034,Sample Customer 34,customer0034@example.test,वेबसाइट बहुत धीमी चल रही है और पेज खुलने में समय लगता है।,hindi,devanagari,technical,medium,technical,True
+SYN-0262,Sample Customer 12,customer0262@example.test,আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে। একটি পেমেন্ট ফেরত দিন।,bangla,bengali,billing,medium,billing,True
+SYN-0130,Sample Customer 30,customer0130@example.test,Mere account se do baar paise cut hue hain. Please ek payment refund karein.,hindi,latin,billing,medium,billing,True
+SYN-0448,Sample Customer 48,customer0448@example.test,Ami amar registered email address change korte chai.,bangla,latin,account,high,account,True
+SYN-0138,Sample Customer 38,customer0138@example.test,Bill mein extra charge add hua hai. Kripya reason samjha dijiye.,hindi,latin,billing,medium,billing,True
+SYN-0019,Sample Customer 19,customer0019@example.test,"मेरे premium plan का भुगतान कट गया है, लेकिन सेवा अभी तक चालू नहीं हुई। कृपया जाँच करें।",hindi,devanagari,billing,medium,billing,True
+SYN-0509,Sample Customer 09,customer0509@example.test,The app stopped working after I installed the latest update.,english,latin,technical,low,technical,True
+SYN-0145,Sample Customer 45,customer0145@example.test,App open karte hi crash ho jata hai. Please issue fix karein.,hindi,latin,technical,low,technical,True
+SYN-0543,Sample Customer 43,customer0543@example.test,My computer files have been locked by ransomware. This is urgent.,english,latin,security,high,security,True
+SYN-0442,Sample Customer 42,customer0442@example.test,Ami amar registered email address change korte chai.,bangla,latin,account,medium,account,True
+SYN-0005,Sample Customer 05,customer0005@example.test,मेरे mobile app का रिफंड अभी तक नहीं आया है। इसकी स्थिति बताएं।,hindi,devanagari,billing,low,billing,True
+SYN-0038,Sample Customer 38,customer0038@example.test,डैशबोर्ड since Monday से लोड नहीं हो रहा है।,hindi,devanagari,technical,medium,technical,True
+SYN-0269,Sample Customer 19,customer0269@example.test,নতুন আপডেট দেওয়ার পর অ্যাপ কাজ করছে না।,bangla,bengali,technical,low,technical,True
+SYN-0526,Sample Customer 26,customer0526@example.test,The website is extremely slow and pages are not opening.,english,latin,technical,medium,technical,True
+SYN-0154,Sample Customer 04,customer0154@example.test,Website bahut slow chal rahi hai aur page open nahi hota.,hindi,latin,technical,medium,technical,True
+SYN-0358,Sample Customer 08,customer0358@example.test,আমি পণ্যটি ব্যবহারের প্রশিক্ষণ নিতে চাই।,bangla,bengali,other,low,general,True
+SYN-0203,Sample Customer 03,customer0203@example.test,New account banate waqt verification complete nahi ho raha.,hindi,latin,account,medium,account,True
+SYN-0303,Sample Customer 03,customer0303@example.test,আমার কম্পিউটারের ফাইল ransomware দিয়ে লক হয়ে গেছে। এটি জরুরি।,bangla,bengali,security,high,security,True
+SYN-0423,Sample Customer 23,customer0423@example.test,Amar computer er file ransomware diye lock hoye geche. Eta urgent.,bangla,latin,security,high,security,True
+SYN-0290,Sample Customer 40,customer0290@example.test,অজানা কেউ আমার অ্যাকাউন্টে ঢুকেছে। দয়া করে এখনই নিরাপত্তা দলে পাঠান।,bangla,bengali,security,high,security,True
+SYN-0568,Sample Customer 18,customer0568@example.test,I would like to change the email address registered to my account.,english,latin,account,high,account,True
+SYN-0134,Sample Customer 34,customer0134@example.test,Mujhe mobile app ke liye galat bill mila hai. Sahi amount batane mein help karein.,hindi,latin,billing,medium,billing,True
+SYN-0162,Sample Customer 12,customer0162@example.test,Report download karne par blank file milti hai. Help karein.,hindi,latin,technical,medium,technical,True
+SYN-0268,Sample Customer 18,customer0268@example.test,ওয়েবসাইট খুব ধীরে চলছে এবং পেজ খুলছে না।,bangla,bengali,technical,high,technical,True
+SYN-0538,Sample Customer 38,customer0538@example.test,Someone changed my password without permission and I cannot sign in.,english,latin,security,high,security,True
+SYN-0281,Sample Customer 31,customer0281@example.test,নতুন আপডেট দেওয়ার পর অ্যাপ কাজ করছে না।,bangla,bengali,technical,low,technical,True
+SYN-0021,Sample Customer 21,customer0021@example.test,"मैंने yesterday भुगतान किया था, लेकिन रसीद नहीं मिली।",hindi,devanagari,billing,low,billing,True
+SYN-0467,Sample Customer 17,customer0467@example.test,Ei service er jonno kono user guide ache?,bangla,latin,other,medium,general,True
+SYN-0386,Sample Customer 36,customer0386@example.test,since Monday theke dashboard load hocche na.,bangla,latin,technical,medium,technical,True
+SYN-0337,Sample Customer 37,customer0337@example.test,আপনাদের পরিষেবা সম্পর্কে কিছু তথ্য জানতে চাই।,bangla,bengali,other,low,general,True
+SYN-0121,Sample Customer 21,customer0121@example.test,"Mere premium plan ka payment cut gaya hai, lekin service abhi tak chalu nahi hui. Please check karein.",hindi,latin,billing,low,billing,True
+SYN-0469,Sample Customer 19,customer0469@example.test,Apnader service somporke kichu information jante chai.,bangla,latin,other,low,general,True
+SYN-0415,Sample Customer 15,customer0415@example.test,Amar mone hocche account hack hoyeche. Unknown login dekhte pachhi.,bangla,latin,security,high,security,True
+SYN-0588,Sample Customer 38,customer0588@example.test,I have a general question. Please direct me to the right department.,english,latin,other,medium,general,True
+SYN-0042,Sample Customer 42,customer0042@example.test,रिपोर्ट डाउनलोड करने पर खाली फाइल मिलती है। कृपया मदद करें।,hindi,devanagari,technical,medium,technical,True
+SYN-0497,Sample Customer 47,customer0497@example.test,My refund for the mobile app has not arrived yet. Can you check its status?,english,latin,billing,low,billing,True
+SYN-0289,Sample Customer 39,customer0289@example.test,আমার মনে হচ্ছে অ্যাকাউন্ট হ্যাক হয়েছে। অচেনা লগইন দেখতে পাচ্ছি।,bangla,bengali,security,high,security,True
+SYN-0459,Sample Customer 09,customer0459@example.test,Apnader team er sathe jogajog korar sothik upay bolun.,bangla,latin,other,medium,general,True
+SYN-0574,Sample Customer 24,customer0574@example.test,I would like to change the email address registered to my account.,english,latin,account,medium,account,True
+SYN-0258,Sample Customer 08,customer0258@example.test,বিলে অতিরিক্ত চার্জ যোগ হয়েছে। এর কারণ বুঝিয়ে বলুন।,bangla,bengali,billing,medium,billing,True
+SYN-0245,Sample Customer 45,customer0245@example.test,আমার mobile app এর রিফান্ড এখনও আসেনি। অবস্থা জানাবেন?,bangla,bengali,billing,low,billing,True
+SYN-0319,Sample Customer 19,customer0319@example.test,আমি পাসওয়ার্ড রিসেট করতে পারছি না।,bangla,bengali,account,medium,account,True
+SYN-0357,Sample Customer 07,customer0357@example.test,আপনাদের দলের সঙ্গে যোগাযোগের সঠিক উপায়টি জানান।,bangla,bengali,other,low,general,True
+SYN-0161,Sample Customer 11,customer0161@example.test,New update install karne ke baad app kaam nahi kar raha.,hindi,latin,technical,low,technical,True
+SYN-0348,Sample Customer 48,customer0348@example.test,"আমার সাধারণ কিছু তথ্য দরকার, সঠিক বিভাগে পাঠান।",bangla,bengali,other,medium,general,True
+SYN-0278,Sample Customer 28,customer0278@example.test,since Monday থেকে ড্যাশবোর্ড লোড হচ্ছে না।,bangla,bengali,technical,medium,technical,True
+SYN-0422,Sample Customer 22,customer0422@example.test,Unknown keu amar account e dhukechhe. Please ekhoni security team e pathan.,bangla,latin,security,high,security,True
+SYN-0112,Sample Customer 12,customer0112@example.test,मैं उत्पाद के उपयोग का प्रशिक्षण लेना चाहता हूँ।,hindi,devanagari,other,medium,general,True
+SYN-0152,Sample Customer 02,customer0152@example.test,Dashboard since Monday se load nahi ho raha hai.,hindi,latin,technical,high,technical,True
+SYN-0332,Sample Customer 32,customer0332@example.test,লগইন করার সময় আমার অ্যাকাউন্টে OTP আসছে না।,bangla,bengali,account,high,account,True
+SYN-0080,Sample Customer 30,customer0080@example.test,मेरे खाते में लॉगिन करते समय OTP नहीं आ रहा है।,hindi,devanagari,account,high,account,True
+SYN-0250,Sample Customer 50,customer0250@example.test,আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে। একটি পেমেন্ট ফেরত দিন।,bangla,bengali,billing,medium,billing,True
+SYN-0544,Sample Customer 44,customer0544@example.test,Someone changed my password without permission and I cannot sign in.,english,latin,security,high,security,True
+SYN-0443,Sample Customer 43,customer0443@example.test,Notun account create korar somoy verification complete hocche na.,bangla,latin,account,medium,account,True
+SYN-0514,Sample Customer 14,customer0514@example.test,The website is extremely slow and pages are not opening.,english,latin,technical,medium,technical,True
+SYN-0458,Sample Customer 08,customer0458@example.test,Available feature gulor list pathate parben?,bangla,latin,other,low,general,True
+SYN-0405,Sample Customer 05,customer0405@example.test,File upload korar somoy error dekhacche.,bangla,latin,technical,low,technical,True
+SYN-0200,Sample Customer 50,customer0200@example.test,Mere account mein login karte waqt OTP nahi aa raha hai.,hindi,latin,account,high,account,True
+SYN-0457,Sample Customer 07,customer0457@example.test,Apnader service somporke kichu information jante chai.,bangla,latin,other,low,general,True
+SYN-0195,Sample Customer 45,customer0195@example.test,Mera account lock ho gaya hai. Please unlock karne mein help karein.,hindi,latin,account,medium,account,True
+SYN-0487,Sample Customer 37,customer0487@example.test,"My payment for the premium plan was deducted, but the service is still inactive. Please check.",english,latin,billing,medium,billing,True
+SYN-0554,Sample Customer 04,customer0554@example.test,I am not receiving the OTP when I try to sign in.,english,latin,account,medium,account,True
+SYN-0206,Sample Customer 06,customer0206@example.test,Mere account mein login karte waqt OTP nahi aa raha hai.,hindi,latin,account,medium,account,True
+SYN-0360,Sample Customer 10,customer0360@example.test,"আমার সাধারণ কিছু তথ্য দরকার, সঠিক বিভাগে পাঠান।",bangla,bengali,other,medium,general,True
+SYN-0247,Sample Customer 47,customer0247@example.test,"আমার premium plan এর টাকা কেটে নেওয়া হয়েছে, কিন্তু পরিষেবা চালু হয়নি। দয়া করে দেখুন।",bangla,bengali,billing,medium,billing,True
+SYN-0361,Sample Customer 11,customer0361@example.test,"Amar premium plan er taka kete neowa hoyeche, kintu service chalu hoyni. Doya kore dekhun.",bangla,latin,billing,low,billing,True
+SYN-0352,Sample Customer 02,customer0352@example.test,আমি পণ্যটি ব্যবহারের প্রশিক্ষণ নিতে চাই।,bangla,bengali,other,medium,general,True
+SYN-0086,Sample Customer 36,customer0086@example.test,मेरे खाते में लॉगिन करते समय OTP नहीं आ रहा है।,hindi,devanagari,account,medium,account,True
+SYN-0539,Sample Customer 39,customer0539@example.test,There is unauthorized activity on my account. Please investigate immediately.,english,latin,security,high,security,True
+SYN-0048,Sample Customer 48,customer0048@example.test,रिपोर्ट डाउनलोड करने पर खाली फाइल मिलती है। कृपया मदद करें।,hindi,devanagari,technical,high,technical,True
+SYN-0008,Sample Customer 08,customer0008@example.test,मुझे mobile app के लिए गलत बिल मिला है। सही राशि बताने में मदद करें।,hindi,devanagari,billing,high,billing,True
+SYN-0359,Sample Customer 09,customer0359@example.test,এই পরিষেবার জন্য কি কোনো ব্যবহারকারী নির্দেশিকা আছে?,bangla,bengali,other,medium,general,True
+SYN-0599,Sample Customer 49,customer0599@example.test,Is there a user guide available for this service?,english,latin,other,medium,general,True
+SYN-0339,Sample Customer 39,customer0339@example.test,আপনাদের দলের সঙ্গে যোগাযোগের সঠিক উপায়টি জানান।,bangla,bengali,other,medium,general,True
+SYN-0407,Sample Customer 07,customer0407@example.test,Notun update dewar por app kaj korche na.,bangla,latin,technical,medium,technical,True
+SYN-0227,Sample Customer 27,customer0227@example.test,Kya is service ke liye user guide available hai?,hindi,latin,other,medium,general,True
+SYN-0039,Sample Customer 39,customer0039@example.test,मुझे फाइल अपलोड करते समय त्रुटि मिल रही है।,hindi,devanagari,technical,medium,technical,True
+SYN-0334,Sample Customer 34,customer0334@example.test,আমি আমার নিবন্ধিত ইমেল ঠিকানা বদলাতে চাই।,bangla,bengali,account,medium,account,True
+SYN-0237,Sample Customer 37,customer0237@example.test,Mujhe aapki team se contact karne ka sahi tarika batayein.,hindi,latin,other,low,general,True
+SYN-0373,Sample Customer 23,customer0373@example.test,"Amar premium plan er taka kete neowa hoyeche, kintu service chalu hoyni. Doya kore dekhun.",bangla,latin,billing,low,billing,True
+SYN-0094,Sample Customer 44,customer0094@example.test,मैं अपना रजिस्टर्ड ईमेल पता बदलना चाहता हूँ।,hindi,devanagari,account,medium,account,True
+SYN-0569,Sample Customer 19,customer0569@example.test,Account verification does not complete when I try to register.,english,latin,account,low,account,True
+SYN-0552,Sample Customer 02,customer0552@example.test,I received an unfamiliar login alert. That activity was not mine.,english,latin,security,high,security,True
+SYN-0230,Sample Customer 30,customer0230@example.test,Kya aap available features ki list bhej sakte hain?,hindi,latin,other,low,general,True
+SYN-0468,Sample Customer 18,customer0468@example.test,"Amar kichu general information dorkar, right department e pathan.",bangla,latin,other,medium,general,True
+SYN-0351,Sample Customer 01,customer0351@example.test,আপনাদের দলের সঙ্গে যোগাযোগের সঠিক উপায়টি জানান।,bangla,bengali,other,medium,general,True
+SYN-0099,Sample Customer 49,customer0099@example.test,मुझे आपकी टीम से संपर्क करने का सही तरीका बताएं।,hindi,devanagari,other,medium,general,True
+SYN-0558,Sample Customer 08,customer0558@example.test,I forgot my username. How can I recover it?,english,latin,account,medium,account,True
+SYN-0056,Sample Customer 06,customer0056@example.test,मेरे खाते में किसी अज्ञात व्यक्ति ने प्रवेश किया है। कृपया तुरंत सुरक्षा टीम को भेजें।,hindi,devanagari,security,high,security,True
+SYN-0510,Sample Customer 10,customer0510@example.test,The downloaded report is empty. Please help me fix this.,english,latin,technical,medium,technical,True
+SYN-0207,Sample Customer 07,customer0207@example.test,Mera account lock ho gaya hai. Please unlock karne mein help karein.,hindi,latin,account,medium,account,True
+SYN-0032,Sample Customer 32,customer0032@example.test,डैशबोर्ड since Monday से लोड नहीं हो रहा है।,hindi,devanagari,technical,high,technical,True
+SYN-0051,Sample Customer 01,customer0051@example.test,मेरे कंप्यूटर की फाइलें ransomware से लॉक हो गई हैं। यह बहुत जरूरी है।,hindi,devanagari,security,high,security,True
+SYN-0331,Sample Customer 31,customer0331@example.test,আমি পাসওয়ার্ড রিসেট করতে পারছি না।,bangla,bengali,account,medium,account,True
+SYN-0335,Sample Customer 35,customer0335@example.test,নতুন অ্যাকাউন্ট তৈরি করার সময় যাচাই সম্পূর্ণ হচ্ছে না।,bangla,bengali,account,medium,account,True
+SYN-0584,Sample Customer 34,customer0584@example.test,Could you send me a list of the available features?,english,latin,other,medium,general,True
+SYN-0479,Sample Customer 29,customer0479@example.test,Ei service er jonno kono user guide ache?,bangla,latin,other,medium,general,True
+SYN-0211,Sample Customer 11,customer0211@example.test,Main apna password reset nahi kar pa raha hoon.,hindi,latin,account,medium,account,True
+SYN-0402,Sample Customer 02,customer0402@example.test,Report download korle blank file pachhi. Help korun.,bangla,latin,technical,medium,technical,True
+SYN-0182,Sample Customer 32,customer0182@example.test,Kisi unknown person ne mere account mein login kiya hai. Please security team ko abhi bhejein.,hindi,latin,security,high,security,True
+SYN-0570,Sample Customer 20,customer0570@example.test,I forgot my username. How can I recover it?,english,latin,account,medium,account,True
+SYN-0409,Sample Customer 09,customer0409@example.test,Amar mone hocche account hack hoyeche. Unknown login dekhte pachhi.,bangla,latin,security,high,security,True
+SYN-0050,Sample Customer 50,customer0050@example.test,मेरे खाते में किसी अज्ञात व्यक्ति ने प्रवेश किया है। कृपया तुरंत सुरक्षा टीम को भेजें।,hindi,devanagari,security,high,security,True
+SYN-0049,Sample Customer 49,customer0049@example.test,मुझे लगता है कि मेरा अकाउंट हैक हो गया है। मैंने अनजान लॉगिन देखा है।,hindi,devanagari,security,high,security,True
+SYN-0098,Sample Customer 48,customer0098@example.test,क्या आप मुझे उपलब्ध सुविधाओं की सूची भेज सकते हैं?,hindi,devanagari,other,low,general,True
+SYN-0209,Sample Customer 09,customer0209@example.test,New account banate waqt verification complete nahi ho raha.,hindi,latin,account,low,account,True
+SYN-0355,Sample Customer 05,customer0355@example.test,আপনাদের পরিষেবা সম্পর্কে কিছু তথ্য জানতে চাই।,bangla,bengali,other,medium,general,True
+SYN-0125,Sample Customer 25,customer0125@example.test,Mere mobile app ka refund abhi tak nahi aaya. Status bata dijiye.,hindi,latin,billing,low,billing,True
+SYN-0243,Sample Customer 43,customer0243@example.test,"আমি yesterday পেমেন্ট করেছি, কিন্তু রসিদ পাইনি।",bangla,bengali,billing,medium,billing,True
+SYN-0296,Sample Customer 46,customer0296@example.test,অজানা কেউ আমার অ্যাকাউন্টে ঢুকেছে। দয়া করে এখনই নিরাপত্তা দলে পাঠান।,bangla,bengali,security,high,security,True
+SYN-0293,Sample Customer 43,customer0293@example.test,আমার অ্যাকাউন্টে অনুমতি ছাড়া কাজ হচ্ছে। এখনই পরীক্ষা করুন।,bangla,bengali,security,high,security,True
+SYN-0521,Sample Customer 21,customer0521@example.test,The app stopped working after I installed the latest update.,english,latin,technical,low,technical,True
+SYN-0400,Sample Customer 50,customer0400@example.test,Website khub slow cholche ebong page khulche na.,bangla,latin,technical,high,technical,True
+SYN-0110,Sample Customer 10,customer0110@example.test,क्या आप मुझे उपलब्ध सुविधाओं की सूची भेज सकते हैं?,hindi,devanagari,other,low,general,True
+SYN-0416,Sample Customer 16,customer0416@example.test,Unknown keu amar account e dhukechhe. Please ekhoni security team e pathan.,bangla,latin,security,high,security,True
+SYN-0343,Sample Customer 43,customer0343@example.test,আপনাদের পরিষেবা সম্পর্কে কিছু তথ্য জানতে চাই।,bangla,bengali,other,medium,general,True
+SYN-0517,Sample Customer 17,customer0517@example.test,The app crashes as soon as I open it. Please investigate.,english,latin,technical,low,technical,True
+SYN-0122,Sample Customer 22,customer0122@example.test,Mujhe mobile app ke liye galat bill mila hai. Sahi amount batane mein help karein.,hindi,latin,billing,medium,billing,True
+SYN-0264,Sample Customer 14,customer0264@example.test,বিলে অতিরিক্ত চার্জ যোগ হয়েছে। এর কারণ বুঝিয়ে বলুন।,bangla,bengali,billing,high,billing,True
+SYN-0398,Sample Customer 48,customer0398@example.test,since Monday theke dashboard load hocche na.,bangla,latin,technical,medium,technical,True
+SYN-0170,Sample Customer 20,customer0170@example.test,Kisi unknown person ne mere account mein login kiya hai. Please security team ko abhi bhejein.,hindi,latin,security,high,security,True
+SYN-0017,Sample Customer 17,customer0017@example.test,मेरे mobile app का रिफंड अभी तक नहीं आया है। इसकी स्थिति बताएं।,hindi,devanagari,billing,low,billing,True
+SYN-0035,Sample Customer 35,customer0035@example.test,नया अपडेट इंस्टॉल करने के बाद ऐप काम नहीं कर रहा है।,hindi,devanagari,technical,medium,technical,True
+SYN-0378,Sample Customer 28,customer0378@example.test,Bill e extra charge jog hoyeche. Er karon bujhiye bolun.,bangla,latin,billing,medium,billing,True
+SYN-0589,Sample Customer 39,customer0589@example.test,I would like some general information about your service.,english,latin,other,low,general,True
+SYN-0524,Sample Customer 24,customer0524@example.test,The dashboard has not loaded since Monday.,english,latin,technical,high,technical,True
+SYN-0363,Sample Customer 13,customer0363@example.test,"Ami yesterday payment korechi, kintu receipt paini.",bangla,latin,billing,medium,billing,True
+SYN-0037,Sample Customer 37,customer0037@example.test,ऐप खोलते ही बंद हो जाता है। कृपया इस समस्या को ठीक करें।,hindi,devanagari,technical,low,technical,True
+SYN-0004,Sample Customer 04,customer0004@example.test,मेरे खाते से दो बार पैसे कटे हैं। कृपया एक भुगतान वापस करें।,hindi,devanagari,billing,high,billing,True
+SYN-0499,Sample Customer 49,customer0499@example.test,"My payment for the premium plan was deducted, but the service is still inactive. Please check.",english,latin,billing,medium,billing,True
+SYN-0540,Sample Customer 40,customer0540@example.test,I received an unfamiliar login alert. That activity was not mine.,english,latin,security,high,security,True
+SYN-0118,Sample Customer 18,customer0118@example.test,मैं उत्पाद के उपयोग का प्रशिक्षण लेना चाहता हूँ।,hindi,devanagari,other,low,general,True
+SYN-0476,Sample Customer 26,customer0476@example.test,Available feature gulor list pathate parben?,bangla,latin,other,medium,general,True
+SYN-0302,Sample Customer 02,customer0302@example.test,অজানা কেউ আমার অ্যাকাউন্টে ঢুকেছে। দয়া করে এখনই নিরাপত্তা দলে পাঠান।,bangla,bengali,security,high,security,True
+SYN-0011,Sample Customer 11,customer0011@example.test,मेरे mobile app का रिफंड अभी तक नहीं आया है। इसकी स्थिति बताएं।,hindi,devanagari,billing,medium,billing,True
+SYN-0174,Sample Customer 24,customer0174@example.test,"Mujhe suspicious login alert mila, aur woh login mera nahi tha.",hindi,latin,security,high,security,True
+SYN-0483,Sample Customer 33,customer0483@example.test,"I made a payment yesterday, but I have not received a receipt.",english,latin,billing,medium,billing,True
+SYN-0116,Sample Customer 16,customer0116@example.test,क्या आप मुझे उपलब्ध सुविधाओं की सूची भेज सकते हैं?,hindi,devanagari,other,medium,general,True
+SYN-0511,Sample Customer 11,customer0511@example.test,The app crashes as soon as I open it. Please investigate.,english,latin,technical,medium,technical,True
+SYN-0062,Sample Customer 12,customer0062@example.test,मेरे खाते में किसी अज्ञात व्यक्ति ने प्रवेश किया है। कृपया तुरंत सुरक्षा टीम को भेजें।,hindi,devanagari,security,high,security,True
+SYN-0232,Sample Customer 32,customer0232@example.test,Main product use karne ki training lena chahta hoon.,hindi,latin,other,medium,general,True
+SYN-0265,Sample Customer 15,customer0265@example.test,অ্যাপ খুললেই বন্ধ হয়ে যাচ্ছে। দয়া করে সমস্যাটি ঠিক করুন।,bangla,bengali,technical,low,technical,True
+SYN-0529,Sample Customer 29,customer0529@example.test,I think my account has been hacked because I see an unfamiliar login.,english,latin,security,high,security,True
+SYN-0438,Sample Customer 38,customer0438@example.test,Ami username bhule gechi. Ki kore recover korbo?,bangla,latin,account,medium,account,True
+SYN-0528,Sample Customer 28,customer0528@example.test,The downloaded report is empty. Please help me fix this.,english,latin,technical,high,technical,True
+SYN-0344,Sample Customer 44,customer0344@example.test,উপলব্ধ সুবিধাগুলির তালিকা পাঠাতে পারবেন?,bangla,bengali,other,medium,general,True
+SYN-0501,Sample Customer 01,customer0501@example.test,"I made a payment yesterday, but I have not received a receipt.",english,latin,billing,low,billing,True
+SYN-0571,Sample Customer 21,customer0571@example.test,I cannot reset my password. Please help me regain access.,english,latin,account,medium,account,True
+SYN-0366,Sample Customer 16,customer0366@example.test,Bill e extra charge jog hoyeche. Er karon bujhiye bolun.,bangla,latin,billing,medium,billing,True
+SYN-0103,Sample Customer 03,customer0103@example.test,आपकी सेवा के बारे में कुछ जानकारी चाहिए।,hindi,devanagari,other,medium,general,True
+SYN-0354,Sample Customer 04,customer0354@example.test,"আমার সাধারণ কিছু তথ্য দরকার, সঠিক বিভাগে পাঠান।",bangla,bengali,other,low,general,True
+SYN-0542,Sample Customer 42,customer0542@example.test,An unknown person accessed my account. Please alert the security team immediately.,english,latin,security,high,security,True
+SYN-0494,Sample Customer 44,customer0494@example.test,I received an incorrect bill for the mobile app. Please confirm the correct amount.,english,latin,billing,medium,billing,True
+SYN-0435,Sample Customer 35,customer0435@example.test,Amar account lock hoye geche. Unlock korte help korun.,bangla,latin,account,medium,account,True
+SYN-0109,Sample Customer 09,customer0109@example.test,आपकी सेवा के बारे में कुछ जानकारी चाहिए।,hindi,devanagari,other,low,general,True
+SYN-0485,Sample Customer 35,customer0485@example.test,My refund for the mobile app has not arrived yet. Can you check its status?,english,latin,billing,low,billing,True
+SYN-0311,Sample Customer 11,customer0311@example.test,আমার অ্যাকাউন্টে অনুমতি ছাড়া কাজ হচ্ছে। এখনই পরীক্ষা করুন।,bangla,bengali,security,high,security,True
+SYN-0478,Sample Customer 28,customer0478@example.test,Ami product use korar training nite chai.,bangla,latin,other,low,general,True
+SYN-0136,Sample Customer 36,customer0136@example.test,Mere account se do baar paise cut hue hain. Please ek payment refund karein.,hindi,latin,billing,high,billing,True
+SYN-0085,Sample Customer 35,customer0085@example.test,मैं अपना पासवर्ड रीसेट नहीं कर पा रहा हूँ।,hindi,devanagari,account,low,account,True
+SYN-0598,Sample Customer 48,customer0598@example.test,I would like training on how to use the product.,english,latin,other,low,general,True
+SYN-0244,Sample Customer 44,customer0244@example.test,আমার অ্যাকাউন্ট থেকে দুবার টাকা কাটা হয়েছে। একটি পেমেন্ট ফেরত দিন।,bangla,bengali,billing,high,billing,True
+SYN-0338,Sample Customer 38,customer0338@example.test,উপলব্ধ সুবিধাগুলির তালিকা পাঠাতে পারবেন?,bangla,bengali,other,low,general,True
+SYN-0066,Sample Customer 16,customer0066@example.test,मुझे संदिग्ध लॉगिन अलर्ट मिला है और यह मेरा लॉगिन नहीं था।,hindi,devanagari,security,high,security,True
+SYN-0065,Sample Customer 15,customer0065@example.test,मेरे खाते से बिना अनुमति के गतिविधि हो रही है। तुरंत जाँच करें।,hindi,devanagari,security,high,security,True
+SYN-0393,Sample Customer 43,customer0393@example.test,File upload korar somoy error dekhacche.,bangla,latin,technical,low,technical,True
+SYN-0273,Sample Customer 23,customer0273@example.test,ফাইল আপলোড করার সময় ত্রুটি দেখাচ্ছে।,bangla,bengali,technical,low,technical,True
+SYN-0545,Sample Customer 45,customer0545@example.test,There is unauthorized activity on my account. Please investigate immediately.,english,latin,security,high,security,True
+SYN-0036,Sample Customer 36,customer0036@example.test,रिपोर्ट डाउनलोड करने पर खाली फाइल मिलती है। कृपया मदद करें।,hindi,devanagari,technical,high,technical,True
+SYN-0249,Sample Customer 49,customer0249@example.test,"আমি yesterday পেমেন্ট করেছি, কিন্তু রসিদ পাইনি।",bangla,bengali,billing,low,billing,True
+SYN-0375,Sample Customer 25,customer0375@example.test,"Ami yesterday payment korechi, kintu receipt paini.",bangla,latin,billing,medium,billing,True
+SYN-0044,Sample Customer 44,customer0044@example.test,डैशबोर्ड since Monday से लोड नहीं हो रहा है।,hindi,devanagari,technical,high,technical,True
+SYN-0041,Sample Customer 41,customer0041@example.test,नया अपडेट इंस्टॉल करने के बाद ऐप काम नहीं कर रहा है।,hindi,devanagari,technical,low,technical,True
+SYN-0291,Sample Customer 41,customer0291@example.test,আমার কম্পিউটারের ফাইল ransomware দিয়ে লক হয়ে গেছে। এটি জরুরি।,bangla,bengali,security,high,security,True
+SYN-0124,Sample Customer 24,customer0124@example.test,Mere account se do baar paise cut hue hain. Please ek payment refund karein.,hindi,latin,billing,high,billing,True
+SYN-0030,Sample Customer 30,customer0030@example.test,रिपोर्ट डाउनलोड करने पर खाली फाइल मिलती है। कृपया मदद करें।,hindi,devanagari,technical,medium,technical,True
+SYN-0123,Sample Customer 23,customer0123@example.test,"Maine yesterday payment kiya tha, lekin receipt nahi mili.",hindi,latin,billing,medium,billing,True
+SYN-0158,Sample Customer 08,customer0158@example.test,Dashboard since Monday se load nahi ho raha hai.,hindi,latin,technical,medium,technical,True
+SYN-0414,Sample Customer 14,customer0414@example.test,"Unknown login alert peyechi, seta ami korini.",bangla,latin,security,high,security,True
+SYN-0500,Sample Customer 50,customer0500@example.test,I received an incorrect bill for the mobile app. Please confirm the correct amount.,english,latin,billing,high,billing,True
+SYN-0462,Sample Customer 12,customer0462@example.test,"Amar kichu general information dorkar, right department e pathan.",bangla,latin,other,low,general,True
+SYN-0010,Sample Customer 10,customer0010@example.test,मेरे खाते से दो बार पैसे कटे हैं। कृपया एक भुगतान वापस करें।,hindi,devanagari,billing,medium,billing,True
+SYN-0534,Sample Customer 34,customer0534@example.test,I received an unfamiliar login alert. That activity was not mine.,english,latin,security,high,security,True
+SYN-0166,Sample Customer 16,customer0166@example.test,Website bahut slow chal rahi hai aur page open nahi hota.,hindi,latin,technical,medium,technical,True
+SYN-0307,Sample Customer 07,customer0307@example.test,আমার মনে হচ্ছে অ্যাকাউন্ট হ্যাক হয়েছে। অচেনা লগইন দেখতে পাচ্ছি।,bangla,bengali,security,high,security,True
+SYN-0001,Sample Customer 01,customer0001@example.test,"मेरे premium plan का भुगतान कट गया है, लेकिन सेवा अभी तक चालू नहीं हुई। कृपया जाँच करें।",hindi,devanagari,billing,low,billing,True
+SYN-0513,Sample Customer 13,customer0513@example.test,I receive an error whenever I try to upload a file.,english,latin,technical,low,technical,True
+SYN-0399,Sample Customer 49,customer0399@example.test,File upload korar somoy error dekhacche.,bangla,latin,technical,medium,technical,True
+SYN-0530,Sample Customer 30,customer0530@example.test,An unknown person accessed my account. Please alert the security team immediately.,english,latin,security,high,security,True
+SYN-0083,Sample Customer 33,customer0083@example.test,नया खाता बनाते समय सत्यापन पूरा नहीं हो रहा है।,hindi,devanagari,account,medium,account,True
+SYN-0451,Sample Customer 01,customer0451@example.test,Ami password reset korte parchhi na.,bangla,latin,account,medium,account,True
+SYN-0192,Sample Customer 42,customer0192@example.test,"Mujhe suspicious login alert mila, aur woh login mera nahi tha.",hindi,latin,security,high,security,True
+SYN-0490,Sample Customer 40,customer0490@example.test,My account was charged twice. Please refund one of the payments.,english,latin,billing,medium,billing,True
+SYN-0102,Sample Customer 02,customer0102@example.test,"मुझे एक सामान्य जानकारी चाहिए, कृपया सही विभाग से जोड़ें।",hindi,devanagari,other,low,general,True
+SYN-0312,Sample Customer 12,customer0312@example.test,"অচেনা লগইনের সতর্কতা পেয়েছি, সেটি আমি করিনি।",bangla,bengali,security,high,security,True
+SYN-0455,Sample Customer 05,customer0455@example.test,Notun account create korar somoy verification complete hocche na.,bangla,latin,account,medium,account,True
+SYN-0328,Sample Customer 28,customer0328@example.test,আমি আমার নিবন্ধিত ইমেল ঠিকানা বদলাতে চাই।,bangla,bengali,account,high,account,True
+SYN-0431,Sample Customer 31,customer0431@example.test,Amar account e permission chara activity hocche. Ekhoni check korun.,bangla,latin,security,high,security,True
+SYN-0153,Sample Customer 03,customer0153@example.test,File upload karte waqt mujhe error mil raha hai.,hindi,latin,technical,low,technical,True
+SYN-0321,Sample Customer 21,customer0321@example.test,আমার অ্যাকাউন্ট লক হয়ে গেছে। আনলক করতে সাহায্য করুন।,bangla,bengali,account,low,account,True
+SYN-0446,Sample Customer 46,customer0446@example.test,Login korar somoy amar account e OTP asche na.,bangla,latin,account,medium,account,True
+SYN-0055,Sample Customer 05,customer0055@example.test,मुझे लगता है कि मेरा अकाउंट हैक हो गया है। मैंने अनजान लॉगिन देखा है।,hindi,devanagari,security,high,security,True
+SYN-0260,Sample Customer 10,customer0260@example.test,আমি mobile app এর জন্য ভুল বিল পেয়েছি। সঠিক পরিমাণ জানাবেন?,bangla,bengali,billing,high,billing,True
+SYN-0092,Sample Customer 42,customer0092@example.test,मेरे खाते में लॉगिन करते समय OTP नहीं आ रहा है।,hindi,devanagari,account,high,account,True
+SYN-0391,Sample Customer 41,customer0391@example.test,App khultei bondho hoye jacche. Doya kore problem ta thik korun.,bangla,latin,technical,medium,technical,True
+SYN-0257,Sample Customer 07,customer0257@example.test,আমার mobile app এর রিফান্ড এখনও আসেনি। অবস্থা জানাবেন?,bangla,bengali,billing,low,billing,True
+SYN-0507,Sample Customer 07,customer0507@example.test,I receive an error whenever I try to upload a file.,english,latin,technical,medium,technical,True
+SYN-0369,Sample Customer 19,customer0369@example.test,"Ami yesterday payment korechi, kintu receipt paini.",bangla,latin,billing,low,billing,True
+SYN-0449,Sample Customer 49,customer0449@example.test,Notun account create korar somoy verification complete hocche na.,bangla,latin,account,low,account,True
+SYN-0472,Sample Customer 22,customer0472@example.test,Ami product use korar training nite chai.,bangla,latin,other,medium,general,True
+SYN-0002,Sample Customer 02,customer0002@example.test,मुझे mobile app के लिए गलत बिल मिला है। सही राशि बताने में मदद करें।,hindi,devanagari,billing,medium,billing,True
+SYN-0233,Sample Customer 33,customer0233@example.test,Kya is service ke liye user guide available hai?,hindi,latin,other,low,general,True
+SYN-0556,Sample Customer 06,customer0556@example.test,I would like to change the email address registered to my account.,english,latin,account,high,account,True
+SYN-0223,Sample Customer 23,customer0223@example.test,Aapki service ke baare mein kuch information chahiye.,hindi,latin,other,medium,general,True
+SYN-0151,Sample Customer 01,customer0151@example.test,App open karte hi crash ho jata hai. Please issue fix karein.,hindi,latin,technical,medium,technical,True
+SYN-0527,Sample Customer 27,customer0527@example.test,The app stopped working after I installed the latest update.,english,latin,technical,medium,technical,True
+SYN-0175,Sample Customer 25,customer0175@example.test,Mujhe lagta hai mera account hack ho gaya hai. Unknown login dikha hai.,hindi,latin,security,high,security,True
+SYN-0329,Sample Customer 29,customer0329@example.test,নতুন অ্যাকাউন্ট তৈরি করার সময় যাচাই সম্পূর্ণ হচ্ছে না।,bangla,bengali,account,low,account,True
+SYN-0394,Sample Customer 44,customer0394@example.test,Website khub slow cholche ebong page khulche na.,bangla,latin,technical,medium,technical,True
+SYN-0137,Sample Customer 37,customer0137@example.test,Mere mobile app ka refund abhi tak nahi aaya. Status bata dijiye.,hindi,latin,billing,low,billing,True
+SYN-0385,Sample Customer 35,customer0385@example.test,App khultei bondho hoye jacche. Doya kore problem ta thik korun.,bangla,latin,technical,low,technical,True
+SYN-0522,Sample Customer 22,customer0522@example.test,The downloaded report is empty. Please help me fix this.,english,latin,technical,medium,technical,True
+SYN-0454,Sample Customer 04,customer0454@example.test,Ami amar registered email address change korte chai.,bangla,latin,account,medium,account,True
+SYN-0350,Sample Customer 50,customer0350@example.test,উপলব্ধ সুবিধাগুলির তালিকা পাঠাতে পারবেন?,bangla,bengali,other,low,general,True
+SYN-0059,Sample Customer 09,customer0059@example.test,मेरे खाते से बिना अनुमति के गतिविधि हो रही है। तुरंत जाँच करें।,hindi,devanagari,security,high,security,True
+SYN-0370,Sample Customer 20,customer0370@example.test,Amar account theke duibar taka keteche. Ekta payment refund korun.,bangla,latin,billing,medium,billing,True
+SYN-0486,Sample Customer 36,customer0486@example.test,There is an extra charge on my invoice. Please explain why.,english,latin,billing,medium,billing,True
+SYN-0006,Sample Customer 06,customer0006@example.test,बिल में अतिरिक्त शुल्क जोड़ा गया है। कृपया इसका कारण समझाएं।,hindi,devanagari,billing,medium,billing,True
+SYN-0492,Sample Customer 42,customer0492@example.test,There is an extra charge on my invoice. Please explain why.,english,latin,billing,high,billing,True
+SYN-0284,Sample Customer 34,customer0284@example.test,since Monday থেকে ড্যাশবোর্ড লোড হচ্ছে না।,bangla,bengali,technical,high,technical,True
+SYN-0129,Sample Customer 29,customer0129@example.test,"Maine yesterday payment kiya tha, lekin receipt nahi mili.",hindi,latin,billing,low,billing,True
+SYN-0562,Sample Customer 12,customer0562@example.test,I would like to change the email address registered to my account.,english,latin,account,medium,account,True
+SYN-0240,Sample Customer 40,customer0240@example.test,"Mujhe general information chahiye, please right department se connect karein.",hindi,latin,other,medium,general,True
+SYN-0484,Sample Customer 34,customer0484@example.test,My account was charged twice. Please refund one of the payments.,english,latin,billing,high,billing,True
+SYN-0196,Sample Customer 46,customer0196@example.test,Main apna registered email address change karna chahta hoon.,hindi,latin,account,high,account,True
+SYN-0198,Sample Customer 48,customer0198@example.test,Main apna username bhool gaya hoon. Recover kaise karun?,hindi,latin,account,medium,account,True
+SYN-0525,Sample Customer 25,customer0525@example.test,I receive an error whenever I try to upload a file.,english,latin,technical,low,technical,True
+SYN-0306,Sample Customer 06,customer0306@example.test,"অচেনা লগইনের সতর্কতা পেয়েছি, সেটি আমি করিনি।",bangla,bengali,security,high,security,True
+SYN-0520,Sample Customer 20,customer0520@example.test,The website is extremely slow and pages are not opening.,english,latin,technical,high,technical,True
+SYN-0573,Sample Customer 23,customer0573@example.test,My account is locked. Please help me unlock it.,english,latin,account,low,account,True
+SYN-0516,Sample Customer 16,customer0516@example.test,The downloaded report is empty. Please help me fix this.,english,latin,technical,high,technical,True
+SYN-0548,Sample Customer 48,customer0548@example.test,An unknown person accessed my account. Please alert the security team immediately.,english,latin,security,high,security,True
+SYN-0322,Sample Customer 22,customer0322@example.test,আমি আমার নিবন্ধিত ইমেল ঠিকানা বদলাতে চাই।,bangla,bengali,account,medium,account,True
+SYN-0079,Sample Customer 29,customer0079@example.test,मैं अपना पासवर्ड रीसेट नहीं कर पा रहा हूँ।,hindi,devanagari,account,medium,account,True
+SYN-0057,Sample Customer 07,customer0057@example.test,मेरे कंप्यूटर की फाइलें ransomware से लॉक हो गई हैं। यह बहुत जरूरी है।,hindi,devanagari,security,high,security,True
+SYN-0441,Sample Customer 41,customer0441@example.test,Amar account lock hoye geche. Unlock korte help korun.,bangla,latin,account,low,account,True
+SYN-0025,Sample Customer 25,customer0025@example.test,ऐप खोलते ही बंद हो जाता है। कृपया इस समस्या को ठीक करें।,hindi,devanagari,technical,low,technical,True
+SYN-0387,Sample Customer 37,customer0387@example.test,File upload korar somoy error dekhacche.,bangla,latin,technical,medium,technical,True
+SYN-0551,Sample Customer 01,customer0551@example.test,There is unauthorized activity on my account. Please investigate immediately.,english,latin,security,high,security,True
+SYN-0253,Sample Customer 03,customer0253@example.test,"আমার premium plan এর টাকা কেটে নেওয়া হয়েছে, কিন্তু পরিষেবা চালু হয়নি। দয়া করে দেখুন।",bangla,bengali,billing,low,billing,True
+SYN-0261,Sample Customer 11,customer0261@example.test,"আমি yesterday পেমেন্ট করেছি, কিন্তু রসিদ পাইনি।",bangla,bengali,billing,low,billing,True
+SYN-0071,Sample Customer 21,customer0071@example.test,मेरे खाते से बिना अनुमति के गतिविधि हो रही है। तुरंत जाँच करें।,hindi,devanagari,security,high,security,True
+SYN-0113,Sample Customer 13,customer0113@example.test,क्या इस सेवा के लिए कोई उपयोगकर्ता गाइड उपलब्ध है?,hindi,devanagari,other,low,general,True
+SYN-0186,Sample Customer 36,customer0186@example.test,"Mujhe suspicious login alert mila, aur woh login mera nahi tha.",hindi,latin,security,high,security,True
+SYN-0205,Sample Customer 05,customer0205@example.test,Main apna password reset nahi kar pa raha hoon.,hindi,latin,account,low,account,True
+SYN-0299,Sample Customer 49,customer0299@example.test,আমার অ্যাকাউন্টে অনুমতি ছাড়া কাজ হচ্ছে। এখনই পরীক্ষা করুন।,bangla,bengali,security,high,security,True
+SYN-0578,Sample Customer 28,customer0578@example.test,Could you send me a list of the available features?,english,latin,other,low,general,True
+SYN-0220,Sample Customer 20,customer0220@example.test,Main product use karne ki training lena chahta hoon.,hindi,latin,other,medium,general,True
+SYN-0300,Sample Customer 50,customer0300@example.test,"অচেনা লগইনের সতর্কতা পেয়েছি, সেটি আমি করিনি।",bangla,bengali,security,high,security,True
+SYN-0383,Sample Customer 33,customer0383@example.test,Amar mobile app er refund ekhono asheni. Status janaben?,bangla,latin,billing,medium,billing,True
+SYN-0135,Sample Customer 35,customer0135@example.test,"Maine yesterday payment kiya tha, lekin receipt nahi mili.",hindi,latin,billing,medium,billing,True
+SYN-0276,Sample Customer 26,customer0276@example.test,রিপোর্ট ডাউনলোড করলে খালি ফাইল পাচ্ছি। সাহায্য করুন।,bangla,bengali,technical,high,technical,True
+SYN-0288,Sample Customer 38,customer0288@example.test,রিপোর্ট ডাউনলোড করলে খালি ফাইল পাচ্ছি। সাহায্য করুন।,bangla,bengali,technical,high,technical,True
+SYN-0382,Sample Customer 32,customer0382@example.test,Amar account theke duibar taka keteche. Ekta payment refund korun.,bangla,latin,billing,medium,billing,True
+SYN-0127,Sample Customer 27,customer0127@example.test,"Mere premium plan ka payment cut gaya hai, lekin service abhi tak chalu nahi hui. Please check karein.",hindi,latin,billing,medium,billing,True
+SYN-0595,Sample Customer 45,customer0595@example.test,I would like some general information about your service.,english,latin,other,medium,general,True
+SYN-0272,Sample Customer 22,customer0272@example.test,since Monday থেকে ড্যাশবোর্ড লোড হচ্ছে না।,bangla,bengali,technical,high,technical,True
+SYN-0147,Sample Customer 47,customer0147@example.test,File upload karte waqt mujhe error mil raha hai.,hindi,latin,technical,medium,technical,True
+SYN-0470,Sample Customer 20,customer0470@example.test,Available feature gulor list pathate parben?,bangla,latin,other,low,general,True
+SYN-0406,Sample Customer 06,customer0406@example.test,Website khub slow cholche ebong page khulche na.,bangla,latin,technical,medium,technical,True
+SYN-0512,Sample Customer 12,customer0512@example.test,The dashboard has not loaded since Monday.,english,latin,technical,high,technical,True
+SYN-0218,Sample Customer 18,customer0218@example.test,Kya aap available features ki list bhej sakte hain?,hindi,latin,other,low,general,True
+SYN-0323,Sample Customer 23,customer0323@example.test,নতুন অ্যাকাউন্ট তৈরি করার সময় যাচাই সম্পূর্ণ হচ্ছে না।,bangla,bengali,account,medium,account,True
+SYN-0217,Sample Customer 17,customer0217@example.test,Aapki service ke baare mein kuch information chahiye.,hindi,latin,other,low,general,True
+SYN-0068,Sample Customer 18,customer0068@example.test,मेरे खाते में किसी अज्ञात व्यक्ति ने प्रवेश किया है। कृपया तुरंत सुरक्षा टीम को भेजें।,hindi,devanagari,security,high,security,True
+SYN-0275,Sample Customer 25,customer0275@example.test,নতুন আপডেট দেওয়ার পর অ্যাপ কাজ করছে না।,bangla,bengali,technical,medium,technical,True
+SYN-0411,Sample Customer 11,customer0411@example.test,Amar computer er file ransomware diye lock hoye geche. Eta urgent.,bangla,latin,security,high,security,True
+SYN-0324,Sample Customer 24,customer0324@example.test,আমি আমার ব্যবহারকারীর নাম ভুলে গেছি। কীভাবে ফিরে পাব?,bangla,bengali,account,high,account,True
+SYN-0590,Sample Customer 40,customer0590@example.test,Could you send me a list of the available features?,english,latin,other,low,general,True
+SYN-0235,Sample Customer 35,customer0235@example.test,Aapki service ke baare mein kuch information chahiye.,hindi,latin,other,medium,general,True
+SYN-0058,Sample Customer 08,customer0058@example.test,किसी ने मेरा पासवर्ड बदल दिया है और मैं लॉगिन नहीं कर पा रहा हूँ।,hindi,devanagari,security,high,security,True
+SYN-0333,Sample Customer 33,customer0333@example.test,আমার অ্যাকাউন্ট লক হয়ে গেছে। আনলক করতে সাহায্য করুন।,bangla,bengali,account,low,account,True
+SYN-0225,Sample Customer 25,customer0225@example.test,Mujhe aapki team se contact karne ka sahi tarika batayein.,hindi,latin,other,low,general,True
+SYN-0277,Sample Customer 27,customer0277@example.test,অ্যাপ খুললেই বন্ধ হয়ে যাচ্ছে। দয়া করে সমস্যাটি ঠিক করুন।,bangla,bengali,technical,low,technical,True
+SYN-0389,Sample Customer 39,customer0389@example.test,Notun update dewar por app kaj korche na.,bangla,latin,technical,low,technical,True
+SYN-0474,Sample Customer 24,customer0474@example.test,"Amar kichu general information dorkar, right department e pathan.",bangla,latin,other,low,general,True
+SYN-0168,Sample Customer 18,customer0168@example.test,Report download karne par blank file milti hai. Help karein.,hindi,latin,technical,high,technical,True
+SYN-0597,Sample Customer 47,customer0597@example.test,Please tell me the correct way to contact your support team.,english,latin,other,low,general,True
+SYN-0176,Sample Customer 26,customer0176@example.test,Kisi unknown person ne mere account mein login kiya hai. Please security team ko abhi bhejein.,hindi,latin,security,high,security,True
+SYN-0074,Sample Customer 24,customer0074@example.test,मेरे खाते में लॉगिन करते समय OTP नहीं आ रहा है।,hindi,devanagari,account,medium,account,True
+SYN-0274,Sample Customer 24,customer0274@example.test,ওয়েবসাইট খুব ধীরে চলছে এবং পেজ খুলছে না।,bangla,bengali,technical,medium,technical,True
+SYN-0215,Sample Customer 15,customer0215@example.test,New account banate waqt verification complete nahi ho raha.,hindi,latin,account,medium,account,True
+SYN-0364,Sample Customer 14,customer0364@example.test,Amar account theke duibar taka keteche. Ekta payment refund korun.,bangla,latin,billing,high,billing,True
+SYN-0380,Sample Customer 30,customer0380@example.test,Ami mobile app er jonno bhul bill peyechi. Sothik amount janaben?,bangla,latin,billing,high,billing,True
+SYN-0167,Sample Customer 17,customer0167@example.test,New update install karne ke baad app kaam nahi kar raha.,hindi,latin,technical,medium,technical,True
+SYN-0374,Sample Customer 24,customer0374@example.test,Ami mobile app er jonno bhul bill peyechi. Sothik amount janaben?,bangla,latin,billing,medium,billing,True
+SYN-0465,Sample Customer 15,customer0465@example.test,Apnader team er sathe jogajog korar sothik upay bolun.,bangla,latin,other,low,general,True
+SYN-0572,Sample Customer 22,customer0572@example.test,I am not receiving the OTP when I try to sign in.,english,latin,account,high,account,True
+SYN-0566,Sample Customer 16,customer0566@example.test,I am not receiving the OTP when I try to sign in.,english,latin,account,medium,account,True
+SYN-0104,Sample Customer 04,customer0104@example.test,क्या आप मुझे उपलब्ध सुविधाओं की सूची भेज सकते हैं?,hindi,devanagari,other,medium,general,True
+SYN-0586,Sample Customer 36,customer0586@example.test,I would like training on how to use the product.,english,latin,other,low,general,True
+SYN-0082,Sample Customer 32,customer0082@example.test,मैं अपना रजिस्टर्ड ईमेल पता बदलना चाहता हूँ।,hindi,devanagari,account,medium,account,True
+SYN-0297,Sample Customer 47,customer0297@example.test,আমার কম্পিউটারের ফাইল ransomware দিয়ে লক হয়ে গেছে। এটি জরুরি।,bangla,bengali,security,high,security,True
+SYN-0234,Sample Customer 34,customer0234@example.test,"Mujhe general information chahiye, please right department se connect karein.",hindi,latin,other,low,general,True
+SYN-0047,Sample Customer 47,customer0047@example.test,नया अपडेट इंस्टॉल करने के बाद ऐप काम नहीं कर रहा है।,hindi,devanagari,technical,medium,technical,True
+SYN-0072,Sample Customer 22,customer0072@example.test,मुझे संदिग्ध लॉगिन अलर्ट मिला है और यह मेरा लॉगिन नहीं था।,hindi,devanagari,security,high,security,True
+SYN-0197,Sample Customer 47,customer0197@example.test,New account banate waqt verification complete nahi ho raha.,hindi,latin,account,low,account,True
+SYN-0371,Sample Customer 21,customer0371@example.test,Amar mobile app er refund ekhono asheni. Status janaben?,bangla,latin,billing,medium,billing,True
+SYN-0301,Sample Customer 01,customer0301@example.test,আমার মনে হচ্ছে অ্যাকাউন্ট হ্যাক হয়েছে। অচেনা লগইন দেখতে পাচ্ছি।,bangla,bengali,security,high,security,True
+SYN-0081,Sample Customer 31,customer0081@example.test,मेरा अकाउंट लॉक हो गया है। कृपया इसे अनलॉक करने में मदद करें।,hindi,devanagari,account,low,account,True
+SYN-0388,Sample Customer 38,customer0388@example.test,Website khub slow cholche ebong page khulche na.,bangla,latin,technical,high,technical,True
+SYN-0128,Sample Customer 28,customer0128@example.test,Mujhe mobile app ke liye galat bill mila hai. Sahi amount batane mein help karein.,hindi,latin,billing,high,billing,True
+SYN-0550,Sample Customer 50,customer0550@example.test,Someone changed my password without permission and I cannot sign in.,english,latin,security,high,security,True
+SYN-0471,Sample Customer 21,customer0471@example.test,Apnader team er sathe jogajog korar sothik upay bolun.,bangla,latin,other,medium,general,True
+SYN-0045,Sample Customer 45,customer0045@example.test,मुझे फाइल अपलोड करते समय त्रुटि मिल रही है।,hindi,devanagari,technical,low,technical,True
+SYN-0271,Sample Customer 21,customer0271@example.test,অ্যাপ খুললেই বন্ধ হয়ে যাচ্ছে। দয়া করে সমস্যাটি ঠিক করুন।,bangla,bengali,technical,medium,technical,True
+SYN-0353,Sample Customer 03,customer0353@example.test,এই পরিষেবার জন্য কি কোনো ব্যবহারকারী নির্দেশিকা আছে?,bangla,bengali,other,low,general,True
+SYN-0368,Sample Customer 18,customer0368@example.test,Ami mobile app er jonno bhul bill peyechi. Sothik amount janaben?,bangla,latin,billing,high,billing,True
+SYN-0100,Sample Customer 50,customer0100@example.test,मैं उत्पाद के उपयोग का प्रशिक्षण लेना चाहता हूँ।,hindi,devanagari,other,medium,general,True
+SYN-0390,Sample Customer 40,customer0390@example.test,Report download korle blank file pachhi. Help korun.,bangla,latin,technical,medium,technical,True
+SYN-0095,Sample Customer 45,customer0095@example.test,नया खाता बनाते समय सत्यापन पूरा नहीं हो रहा है।,hindi,devanagari,account,medium,account,True
+SYN-0594,Sample Customer 44,customer0594@example.test,I have a general question. Please direct me to the right department.,english,latin,other,low,general,True
+SYN-0345,Sample Customer 45,customer0345@example.test,আপনাদের দলের সঙ্গে যোগাযোগের সঠিক উপায়টি জানান।,bangla,bengali,other,low,general,True
+SYN-0221,Sample Customer 21,customer0221@example.test,Kya is service ke liye user guide available hai?,hindi,latin,other,low,general,True
+SYN-0160,Sample Customer 10,customer0160@example.test,Website bahut slow chal rahi hai aur page open nahi hota.,hindi,latin,technical,high,technical,True
+SYN-0577,Sample Customer 27,customer0577@example.test,I would like some general information about your service.,english,latin,other,low,general,True
+SYN-0349,Sample Customer 49,customer0349@example.test,আপনাদের পরিষেবা সম্পর্কে কিছু তথ্য জানতে চাই।,bangla,bengali,other,low,general,True
+SYN-0591,Sample Customer 41,customer0591@example.test,Please tell me the correct way to contact your support team.,english,latin,other,medium,general,True
+SYN-0164,Sample Customer 14,customer0164@example.test,Dashboard since Monday se load nahi ho raha hai.,hindi,latin,technical,high,technical,True
+SYN-0007,Sample Customer 07,customer0007@example.test,"मेरे premium plan का भुगतान कट गया है, लेकिन सेवा अभी तक चालू नहीं हुई। कृपया जाँच करें।",hindi,devanagari,billing,medium,billing,True
+SYN-0285,Sample Customer 35,customer0285@example.test,ফাইল আপলোড করার সময় ত্রুটি দেখাচ্ছে।,bangla,bengali,technical,low,technical,True
+SYN-0460,Sample Customer 10,customer0460@example.test,Ami product use korar training nite chai.,bangla,latin,other,medium,general,True
+SYN-0226,Sample Customer 26,customer0226@example.test,Main product use karne ki training lena chahta hoon.,hindi,latin,other,low,general,True
+SYN-0430,Sample Customer 30,customer0430@example.test,"Keu amar password change kore diyeche, ami login korte parchhi na.",bangla,latin,security,high,security,True
+SYN-0593,Sample Customer 43,customer0593@example.test,Is there a user guide available for this service?,english,latin,other,low,general,True
+SYN-0204,Sample Customer 04,customer0204@example.test,Main apna username bhool gaya hoon. Recover kaise karun?,hindi,latin,account,high,account,True
+SYN-0575,Sample Customer 25,customer0575@example.test,Account verification does not complete when I try to register.,english,latin,account,medium,account,True
+SYN-0028,Sample Customer 28,customer0028@example.test,वेबसाइट बहुत धीमी चल रही है और पेज खुलने में समय लगता है।,hindi,devanagari,technical,high,technical,True
+SYN-0518,Sample Customer 18,customer0518@example.test,The dashboard has not loaded since Monday.,english,latin,technical,medium,technical,True
+SYN-0239,Sample Customer 39,customer0239@example.test,Kya is service ke liye user guide available hai?,hindi,latin,other,medium,general,True
+SYN-0224,Sample Customer 24,customer0224@example.test,Kya aap available features ki list bhej sakte hain?,hindi,latin,other,medium,general,True
+SYN-0096,Sample Customer 46,customer0096@example.test,मैं अपना यूज़रनेम भूल गया हूँ। उसे वापस पाने का तरीका बताएं।,hindi,devanagari,account,high,account,True
+SYN-0031,Sample Customer 31,customer0031@example.test,ऐप खोलते ही बंद हो जाता है। कृपया इस समस्या को ठीक करें।,hindi,devanagari,technical,medium,technical,True
+SYN-0033,Sample Customer 33,customer0033@example.test,मुझे फाइल अपलोड करते समय त्रुटि मिल रही है।,hindi,devanagari,technical,low,technical,True
+SYN-0433,Sample Customer 33,customer0433@example.test,Ami password reset korte parchhi na.,bangla,latin,account,low,account,True
+SYN-0090,Sample Customer 40,customer0090@example.test,मैं अपना यूज़रनेम भूल गया हूँ। उसे वापस पाने का तरीका बताएं।,hindi,devanagari,account,medium,account,True
+SYN-0559,Sample Customer 09,customer0559@example.test,I cannot reset my password. Please help me regain access.,english,latin,account,medium,account,True
+SYN-0105,Sample Customer 05,customer0105@example.test,मुझे आपकी टीम से संपर्क करने का सही तरीका बताएं।,hindi,devanagari,other,low,general,True
+SYN-0143,Sample Customer 43,customer0143@example.test,Mere mobile app ka refund abhi tak nahi aaya. Status bata dijiye.,hindi,latin,billing,medium,billing,True
+SYN-0229,Sample Customer 29,customer0229@example.test,Aapki service ke baare mein kuch information chahiye.,hindi,latin,other,low,general,True
+SYN-0251,Sample Customer 01,customer0251@example.test,আমার mobile app এর রিফান্ড এখনও আসেনি। অবস্থা জানাবেন?,bangla,bengali,billing,medium,billing,True
+SYN-0282,Sample Customer 32,customer0282@example.test,রিপোর্ট ডাউনলোড করলে খালি ফাইল পাচ্ছি। সাহায্য করুন।,bangla,bengali,technical,medium,technical,True
+SYN-0026,Sample Customer 26,customer0026@example.test,डैशबोर्ड since Monday से लोड नहीं हो रहा है।,hindi,devanagari,technical,medium,technical,True
+SYN-0115,Sample Customer 15,customer0115@example.test,आपकी सेवा के बारे में कुछ जानकारी चाहिए।,hindi,devanagari,other,medium,general,True

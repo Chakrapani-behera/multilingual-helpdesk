@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-dotenv
+groq
+pandas
+pwdlib[argon2]
+PyJWT
+python-multipart
+cryptography
+slowapi
+email-validator
