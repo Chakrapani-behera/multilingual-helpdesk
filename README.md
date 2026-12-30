@@ -9,13 +9,14 @@ An AI-powered helpdesk application that classifies and routes customer support t
 - Detects language and writing script.
 - Predicts ticket category and urgency.
 - Provides classification confidence scores.
-- Supports romanized language input, such as Hinglish and Banglish.
+- Supports romanized language input, including Hinglish and Banglish.
 
 ### 2. Automatic Ticket Routing
 - Routes tickets to appropriate support queues based on classification results.
 - Supports configurable routing rules.
 - Allows agents to manually update ticket assignments.
 - Records routing changes and agent feedback.
+- Supports triage handling for uncertain classifications through configured routing rules.
 
 ### 3. Ticket and Conversation Management
 - Create and track customer support tickets.
@@ -35,7 +36,16 @@ An AI-powered helpdesk application that classifies and routes customer support t
 - Routing accuracy displayed using agent feedback and accuracy percentages.
 - Average first-response and resolution times.
 - Per-language classification accuracy displayed in the reports dashboard.
-- Detailed classification evaluation on the synthetic ticket dataset, including accuracy, precision, recall, F1-score, confusion matrices, exact-match accuracy, and per-language performance, printed through a backend evaluation script.
+- Detailed classification evaluation on the synthetic ticket dataset, including:
+  - Accuracy
+  - Precision
+  - Recall
+  - F1-score
+  - Confusion matrices
+  - Exact-match accuracy
+  - Per-language classification performance
+
+Detailed evaluation results are printed through backend evaluation scripts.
 
 ### 6. Administration and Security
 - Role-based access for administrators and agents.
@@ -45,7 +55,8 @@ An AI-powered helpdesk application that classifies and routes customer support t
 - HTTP-only authentication cookies.
 - Password hashing using Argon2.
 - Encryption of stored model API keys.
-- API rate limiting and application logging.
+- API rate limiting.
+- Application logging.
 
 ## Technology Stack
 
@@ -53,7 +64,9 @@ An AI-powered helpdesk application that classifies and routes customer support t
 - Python
 - FastAPI
 - SQLAlchemy
-- SQLite
+- SQLite (local Docker development)
+- PostgreSQL (hosted database)
+- Neon PostgreSQL
 - Groq API
 - PyJWT
 - Cryptography
@@ -65,9 +78,10 @@ An AI-powered helpdesk application that classifies and routes customer support t
 - TypeScript
 - Tailwind CSS
 
-### Deployment
+### Deployment and Infrastructure
 - Docker
 - Docker Compose
+- PostgreSQL database support
 
 ## Project Structure
 
@@ -97,8 +111,10 @@ multilingual-helpdesk/
 │   └── Dockerfile
 ├── docker-compose.yml
 ├── README.md
+├── CHANGELOG.md
 └── .gitignore
 ```
+
 ## Prerequisites
 
 Install the following before running the project:
@@ -106,6 +122,7 @@ Install the following before running the project:
 - Docker
 - Docker Compose
 - Git
+- Python 3 (for running tests outside Docker)
 
 A Groq API key is required for AI-powered classification and reply generation.
 
@@ -114,7 +131,8 @@ A Groq API key is required for AI-powered classification and reply generation.
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Chakrapani-behera/multilingual-helpdesk.git
+
 cd multilingual-helpdesk
 ```
 
@@ -128,31 +146,31 @@ cp backend/.env.example backend/.env
 
 Open `backend/.env` and configure the required environment variables.
 
-Important settings include:
+Example configuration:
 
 ```env
-# Groq AI Configuration
+# AI Configuration
 GROQ_API_KEY=your_groq_api_key
 GROQ_MODEL=your_supported_groq_model
 
-# JWT Authentication
-JWT_SECRET_KEY=your_secure_random_secret
-JWT_ALGORITHM=HS256
-ACCESS_TOKEN_EXPIRE_MINUTES=15
-REFRESH_TOKEN_EXPIRE_DAYS=7
+# Security
+SETTINGS_ENCRYPTION_KEY=your_fernet_encryption_key
 
-# Encryption
-SETTINGS_ENCRYPTION_KEY=your_fernet_key
+# Database
+DATABASE_URL=sqlite:///./helpdesk.db
 
-# Cookie Security
+# Cookie Configuration
 COOKIE_SECURE=false
+
+# Frontend URL
+FRONTEND_URL=http://localhost:3000
 
 # Logging
 LOG_LEVEL=INFO
 LOG_FILE=logs/backend.log
 ```
 
-Generate a Fernet encryption key using:
+Generate a Fernet encryption key:
 
 ```bash
 python -c "from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())"
@@ -160,9 +178,12 @@ python -c "from cryptography.fernet import Fernet; print(Fernet.generate_key().d
 
 Use the generated value for `SETTINGS_ENCRYPTION_KEY`.
 
-**Important:** Keep the encryption key unchanged after configuring model API keys. Changing it without re-encrypting stored keys will make previously encrypted keys unreadable.
+**Important security notes:**
 
-Never commit `.env` files or actual API keys to version control.
+- Keep your encryption key secure.
+- Keep the encryption key unchanged after configuring model API keys. Changing it without re-encrypting stored keys will make previously encrypted keys unreadable.
+- Never commit `.env` files or actual API keys to version control.
+- Use separate credentials for development and production.
 
 ### 3. Build and Start the Application
 
@@ -170,6 +191,7 @@ From the project root, run:
 
 ```bash
 sudo docker compose build
+
 sudo docker compose up -d
 ```
 
@@ -185,6 +207,8 @@ View backend logs:
 sudo docker compose logs -f backend
 ```
 
+Docker Compose configures the local backend to use SQLite inside the container.
+
 ### 4. Access the Application
 
 Once the containers are running:
@@ -196,19 +220,21 @@ Once the containers are running:
 | API Documentation | http://localhost:8000/docs |
 | Health Check | http://localhost:8000/health |
 
-Log in using an account configured for the application.
+Log in using an administrator or agent account configured for the application.
 
 ### 5. Configure the AI Model
 
 After logging in with an administrator account:
 
 1. Open the Model Settings page.
-2. Select the supported provider and model.
-3. Enter your API key.
+2. Configure the available model settings.
+3. Enter your Groq API key where required.
 4. Save the settings.
 5. Use the Test Connection option to verify the configuration.
 
-The API key is encrypted before being stored in the database.
+Stored model API keys are encrypted before being saved in the database.
+
+The backend currently uses the Groq client for AI-powered operations.
 
 ## Dataset and Evaluation
 
@@ -218,7 +244,7 @@ The project includes a synthetic dataset containing 600 multilingual support tic
 backend/data/synthetic_tickets_600.csv
 ```
 
-The dataset is used to evaluate ticket classification and routing-related performance.
+The dataset contains labeled support examples used for classification evaluation.
 
 ### Run Classification
 
@@ -266,16 +292,23 @@ The backend test suite covers:
 - SLA functionality
 - Rate limiting
 
-For local testing, install the backend dependencies and the required test packages:
+To run tests locally:
 
 ```bash
 cd backend
+
 pip install -r requirements.txt
+
 pip install pytest httpx
+
 python -m pytest -v
 ```
 
-## Database Persistence
+## Database Configuration and Persistence
+
+The application supports SQLite for local development and PostgreSQL for hosted database deployments.
+
+### Local Docker Database
 
 Docker Compose uses a named volume to persist the SQLite database.
 
@@ -301,6 +334,16 @@ The database volume is preserved.
 sudo docker compose down -v
 ```
 
+Use it only when you intentionally want to remove the local database.
+
+### PostgreSQL Database
+
+For hosted deployments, configure the `DATABASE_URL` environment variable with your PostgreSQL connection string.
+
+The application supports PostgreSQL through SQLAlchemy and the PostgreSQL database driver.
+
+For production deployment, keep database credentials in the hosting platform's environment variables rather than committing them to the repository.
+
 ## Logging
 
 The backend uses Python logging to record application events and errors.
@@ -313,13 +356,52 @@ sudo docker compose logs -f backend
 
 Log level and log file settings can be configured through environment variables.
 
+## Troubleshooting
+
+### Backend container is not starting
+
+Check the backend logs:
+
+```bash
+sudo docker compose logs backend
+```
+
+Verify that the required environment variables are configured correctly.
+
+### Frontend cannot connect to the backend
+
+Check that both containers are running:
+
+```bash
+sudo docker compose ps
+```
+
+Verify the frontend API configuration and backend URL.
+
+### AI requests are failing
+
+Check the following:
+
+- Groq API key is valid.
+- Configured model is supported.
+- API quota is available.
+- Backend logs do not show authentication or connection errors.
+
+### Database records are missing
+
+Check that the Docker named volume is present and that the application is using the expected database URL.
+
+Avoid running `docker compose down -v` unless you intend to delete the database volume.
+
 ## Current Limitations
 
 - The application supports English, Hindi, and Bangla.
 - AI-powered features require a valid model provider API key.
 - Classification performance depends on the model, dataset, and available API quota.
 - The included dataset is synthetic and does not represent real customer support traffic.
-- Real email-server integration and voice-based support are not included in the current implementation.
+- Real email-server integration is not included.
+- Voice-based support is not included.
+- Languages beyond English, Hindi, and Bangla are not included.
 
 ## Future Improvements
 
@@ -332,10 +414,11 @@ Log level and log file settings can be configured through environment variables.
 ## Security Notes
 
 - Do not commit environment files or API keys.
-- Use strong, unique JWT secrets.
+- Use strong, unique authentication secrets.
 - Keep the settings encryption key secure and persistent.
 - Enable secure cookies when deploying behind HTTPS.
 - Use appropriate access permissions for administrator and agent accounts.
+- Keep database connection strings and production credentials outside source control.
 
 ## License
 
