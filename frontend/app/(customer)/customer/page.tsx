@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 
 const actions = [
@@ -33,13 +34,34 @@ const actions = [
   },
 ];
 
+const steps = [
+  {
+    number: "01",
+    title: "Submit your issue",
+    description:
+      "Describe your problem using your preferred language.",
+  },
+  {
+    number: "02",
+    title: "We process your request",
+    description:
+      "Our intelligent system analyzes and routes your ticket to the appropriate team.",
+  },
+  {
+    number: "03",
+    title: "Get support",
+    description:
+      "Track your ticket and receive updates from our support team.",
+  },
+];
+
 export default function CustomerPortalPage() {
   return (
-    <main className="min-h-screen bg-slate-50 text-slate-900">
+    <main className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-white">
-        <div className="absolute -right-20 -top-24 h-72 w-72 rounded-full bg-blue-100/60 blur-3xl" />
-        <div className="absolute -bottom-32 -left-20 h-72 w-72 rounded-full bg-indigo-100/60 blur-3xl" />
+        <div className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full bg-blue-100/60 blur-3xl" />
+        <div className="pointer-events-none absolute -bottom-32 -left-20 h-72 w-72 rounded-full bg-indigo-100/60 blur-3xl" />
 
         <div className="relative mx-auto max-w-7xl px-4 py-16 text-center sm:px-6 sm:py-20 lg:px-8 lg:py-24">
           <span className="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-blue-50 px-4 py-2 text-xs font-semibold text-blue-700 sm:text-sm">
@@ -47,7 +69,7 @@ export default function CustomerPortalPage() {
             We're here to help
           </span>
 
-          <h1 className="mx-auto mt-6 max-w-3xl text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
+          <h1 className="mx-auto mt-6 max-w-3xl text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl md:text-5xl lg:text-6xl">
             How can we help you{" "}
             <span className="text-blue-600">today?</span>
           </h1>
@@ -58,17 +80,17 @@ export default function CustomerPortalPage() {
             updated with our multilingual support team.
           </p>
 
-          <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+          <div className="mt-8 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
             <Link
               href="/submit-ticket"
-              className="rounded-xl bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-600/20 transition hover:bg-blue-700"
+              className="inline-flex items-center justify-center rounded-xl bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-600/20 transition hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2"
             >
               Submit a Ticket →
             </Link>
 
             <Link
               href="/track-ticket"
-              className="rounded-xl border border-slate-200 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition hover:border-blue-300 hover:bg-blue-50"
+              className="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition hover:border-blue-300 hover:bg-blue-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2"
             >
               Track Existing Ticket
             </Link>
@@ -77,7 +99,7 @@ export default function CustomerPortalPage() {
       </section>
 
       {/* Support Options */}
-      <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+      <section className="mx-auto w-full max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
         <div className="mb-8 text-center sm:mb-10">
           <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
             How can we assist you?
@@ -88,15 +110,15 @@ export default function CustomerPortalPage() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {actions.map((action) => (
             <Link
               key={action.title}
               href={action.href}
-              className="group flex min-w-0 flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl sm:p-7"
+              className="group flex min-w-0 flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 sm:p-7"
             >
               <div
-                className={`flex h-14 w-14 items-center justify-center rounded-2xl text-3xl font-medium ${action.iconStyle}`}
+                className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-3xl font-medium ${action.iconStyle}`}
               >
                 {action.icon}
               </div>
@@ -116,7 +138,10 @@ export default function CustomerPortalPage() {
                   {action.button}
                 </span>
 
-                <span className="text-lg text-blue-600 transition-transform group-hover:translate-x-1">
+                <span
+                  aria-hidden="true"
+                  className="text-lg text-blue-600 transition-transform group-hover:translate-x-1"
+                >
                   →
                 </span>
               </div>
@@ -139,26 +164,7 @@ export default function CustomerPortalPage() {
           </div>
 
           <div className="mt-10 grid grid-cols-1 gap-8 sm:grid-cols-3 sm:gap-6">
-            {[
-              {
-                number: "01",
-                title: "Submit your issue",
-                description:
-                  "Describe your problem using your preferred language.",
-              },
-              {
-                number: "02",
-                title: "We process your request",
-                description:
-                  "Our intelligent system analyzes and routes your ticket to the appropriate team.",
-              },
-              {
-                number: "03",
-                title: "Get support",
-                description:
-                  "Track your ticket and receive updates from our support team.",
-              },
-            ].map((step) => (
+            {steps.map((step) => (
               <div key={step.number} className="text-center">
                 <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-blue-50 text-sm font-bold text-blue-700">
                   {step.number}
@@ -178,8 +184,8 @@ export default function CustomerPortalPage() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-slate-900">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 py-7 text-center sm:flex-row sm:px-6 sm:text-left lg:px-8">
+      <footer className="mt-auto bg-slate-900">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 px-4 py-7 text-center sm:flex-row sm:px-6 sm:text-left lg:px-8">
           <div>
             <p className="font-semibold text-white">
               Multilingual Helpdesk
@@ -190,9 +196,18 @@ export default function CustomerPortalPage() {
             </p>
           </div>
 
-          <p className="text-xs text-slate-400">
-            © {new Date().getFullYear()} Multilingual Helpdesk. All rights reserved.
-          </p>
+          <div className="flex flex-col items-center gap-3 sm:flex-row sm:gap-6">
+            <Link
+              href="/dashboard"
+              className="inline-flex items-center justify-center rounded-lg border border-slate-600 px-4 py-2 text-sm font-medium text-slate-200 transition hover:border-blue-400 hover:bg-slate-800 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
+            >
+              Go to Dashboard →
+            </Link>
+
+            <p className="text-xs text-slate-400">
+              © {new Date().getFullYear()} Multilingual Helpdesk. All rights reserved.
+            </p>
+          </div>
         </div>
       </footer>
     </main>
