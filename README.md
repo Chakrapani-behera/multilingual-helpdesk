@@ -5,6 +5,7 @@ An AI-powered helpdesk application that classifies and routes customer support t
 ## Features
 
 ### 1. Multilingual Ticket Classification
+
 - Supports English, Hindi, and Bangla.
 - Detects language and writing script.
 - Predicts ticket category and urgency.
@@ -12,6 +13,7 @@ An AI-powered helpdesk application that classifies and routes customer support t
 - Supports romanized language input, including Hinglish and Banglish.
 
 ### 2. Automatic Ticket Routing
+
 - Routes tickets to appropriate support queues based on classification results.
 - Supports configurable routing rules.
 - Allows agents to manually update ticket assignments.
@@ -19,6 +21,7 @@ An AI-powered helpdesk application that classifies and routes customer support t
 - Supports triage handling for uncertain classifications through configured routing rules.
 
 ### 3. Ticket and Conversation Management
+
 - Create and track customer support tickets.
 - View ticket details and conversation history.
 - Add internal notes for agents.
@@ -26,12 +29,14 @@ An AI-powered helpdesk application that classifies and routes customer support t
 - Track ticket response and resolution times.
 
 ### 4. AI-Assisted Agent Workspace
+
 - Generates AI-assisted reply drafts.
 - Allows agents to review and edit replies before sending.
 - Supports customer conversations and internal notes.
 - Provides ticket management tools for support agents.
 
 ### 5. Reports and Analytics
+
 - Ticket volume reports grouped by language and category.
 - Routing accuracy displayed using agent feedback and accuracy percentages.
 - Average first-response and resolution times.
@@ -48,9 +53,12 @@ An AI-powered helpdesk application that classifies and routes customer support t
 Detailed evaluation results are printed through backend evaluation scripts.
 
 ### 6. Administration and Security
+
 - Role-based access for administrators and agents.
 - Configurable routing rules.
 - AI model and endpoint settings.
+- Support for Groq, OpenRouter, and NVIDIA NIM model providers.
+- AI provider connection testing.
 - JWT-based authentication.
 - HTTP-only authentication cookies.
 - Password hashing using Argon2.
@@ -61,24 +69,28 @@ Detailed evaluation results are printed through backend evaluation scripts.
 ## Technology Stack
 
 ### Backend
+
 - Python
 - FastAPI
 - SQLAlchemy
 - SQLite (local Docker development)
 - PostgreSQL (hosted database)
 - Neon PostgreSQL
-- Groq API
+- OpenAI-compatible model API integration
+- Groq, OpenRouter, and NVIDIA NIM provider configuration
 - PyJWT
 - Cryptography
 - SlowAPI
 
 ### Frontend
+
 - Next.js
 - React
 - TypeScript
 - Tailwind CSS
 
 ### Deployment and Infrastructure
+
 - Docker
 - Docker Compose
 - PostgreSQL database support
@@ -90,6 +102,9 @@ multilingual-helpdesk/
 ├── backend/
 │   ├── app/
 │   │   ├── database/
+│   │   │   ├── create_admin.py
+│   │   │   ├── seed_routing_rules.py
+│   │   │   └── import_dataset.py
 │   │   ├── evaluation/
 │   │   ├── routers/
 │   │   ├── schemas/
@@ -119,12 +134,12 @@ multilingual-helpdesk/
 
 Install the following before running the project:
 
+- Git
 - Docker
 - Docker Compose
-- Git
 - Python 3 (for running tests outside Docker)
 
-A Groq API key is required for AI-powered classification and reply generation.
+An AI provider API key is required for AI-powered classification and reply generation. You can configure a supported provider from the administrator Model Settings page.
 
 ## Installation and Setup
 
@@ -132,7 +147,6 @@ A Groq API key is required for AI-powered classification and reply generation.
 
 ```bash
 git clone https://github.com/Chakrapani-behera/multilingual-helpdesk.git
-
 cd multilingual-helpdesk
 ```
 
@@ -149,7 +163,7 @@ Open `backend/.env` and configure the required environment variables.
 Example configuration:
 
 ```env
-# AI Configuration
+# AI Configuration (optional fallback configuration)
 GROQ_API_KEY=your_groq_api_key
 GROQ_MODEL=your_supported_groq_model
 
@@ -191,7 +205,6 @@ From the project root, run:
 
 ```bash
 sudo docker compose build
-
 sudo docker compose up -d
 ```
 
@@ -222,19 +235,57 @@ Once the containers are running:
 
 Log in using an administrator or agent account configured for the application.
 
-### 5. Configure the AI Model
+### 5. Create the Initial Administrator
 
-After logging in with an administrator account:
+After the backend container is running, open a second terminal at the project root and run:
+
+```bash
+sudo docker compose exec backend python -m app.database.create_admin
+```
+
+Follow the prompts to enter the administrator name, email address, and password. Use a strong password and do not share it.
+
+Run this command when initializing a new database. Do not create duplicate administrator accounts unnecessarily.
+
+### 6. Seed the Default Routing Rules
+
+Run the routing-rule seed module:
+
+```bash
+sudo docker compose exec backend python -m app.database.seed_routing_rules
+```
+
+This initializes the default routing rules used by the ticket-routing workflow. Run it when setting up a new database. If you are unsure whether the seed operation is safe to repeat, check the existing database before running it again.
+
+### 7. Import the Synthetic Dataset (Optional)
+
+To load the synthetic evaluation tickets into the application database, run:
+
+```bash
+sudo docker compose exec backend python -m app.database.import_dataset
+```
+
+The import script reads `data/synthetic_tickets_600.csv` from the backend container's working directory and imports the synthetic tickets, their initial customer messages, and ticket creation events.
+
+The script checks whether each ticket number already exists. Existing tickets are skipped to avoid importing the same ticket twice.
+
+This step is optional and is intended for testing and classification evaluation. It is not required to create the administrator account or start the helpdesk. Run it after the database and required queues have been initialized.
+
+### 8. Configure the AI Model
+
+Log in using the administrator account:
 
 1. Open the Model Settings page.
-2. Configure the available model settings.
-3. Enter your Groq API key where required.
-4. Save the settings.
-5. Use the Test Connection option to verify the configuration.
+2. Select a provider: Groq, OpenRouter, or NVIDIA NIM.
+3. Enter the exact model identifier supported by that provider.
+4. Enter the provider API key.
+5. Set the base URL if a custom endpoint is required. The application provides defaults for supported providers.
+6. Save the settings.
+7. Use **Test Connection** to verify the configuration.
 
-Stored model API keys are encrypted before being saved in the database.
+The application uses an OpenAI-compatible client for the supported providers. Stored model API keys are encrypted before being saved in the database. Never commit API keys to the repository or include them in the release ZIP.
 
-The backend currently uses the Groq client for AI-powered operations.
+Provider access, model availability, rate limits, and pricing depend on the provider and the selected model. Review the provider's current terms before use.
 
 ## Dataset and Evaluation
 
@@ -296,11 +347,8 @@ To run tests locally:
 
 ```bash
 cd backend
-
 pip install -r requirements.txt
-
 pip install pytest httpx
-
 python -m pytest -v
 ```
 
@@ -382,10 +430,20 @@ Verify the frontend API configuration and backend URL.
 
 Check the following:
 
-- Groq API key is valid.
-- Configured model is supported.
-- API quota is available.
+- The selected provider API key is valid.
+- The configured model identifier is supported by that provider.
+- The provider's API quota and rate limits have not been exceeded.
+- The configured base URL is correct.
 - Backend logs do not show authentication or connection errors.
+
+### Dataset import fails
+
+Check that:
+
+- The CSV file exists at `backend/data/synthetic_tickets_600.csv` in the project.
+- The backend container can access the file at `data/synthetic_tickets_600.csv` relative to its working directory.
+- The required support queues have been initialized before importing tickets.
+- The CSV columns match the fields expected by the import script.
 
 ### Database records are missing
 
@@ -395,13 +453,14 @@ Avoid running `docker compose down -v` unless you intend to delete the database 
 
 ## Current Limitations
 
-- The application supports English, Hindi, and Bangla.
-- AI-powered features require a valid model provider API key.
-- Classification performance depends on the model, dataset, and available API quota.
-- The included dataset is synthetic and does not represent real customer support traffic.
+- The application supports English, Hindi, and Bangla; other languages are not included.
+- AI-powered classification and reply generation require a valid API key for a supported model provider. Provider availability and usage limits may vary.
+- Classification performance depends on the selected model, evaluation data, and available API quota.
+- The included 600-ticket dataset is synthetic and does not represent real customer support traffic.
+- Customer login and account-based authentication have not been implemented. The customer **My Tickets** functionality stores ticket information in the browser's `localStorage`. Saved tickets are therefore available only in the same browser on the same device. They will not automatically appear in another browser or on another device.
 - Real email-server integration is not included.
 - Voice-based support is not included.
-- Languages beyond English, Hindi, and Bangla are not included.
+- Customer ticket history is not synchronized across devices. Account-based customer history and server-side synchronization are possible future improvements.
 
 ## Future Improvements
 
@@ -410,6 +469,7 @@ Avoid running `docker compose down -v` unless you intend to delete the database 
 - More comprehensive classification evaluation.
 - Integration with real email support systems.
 - Additional analytics and reporting features.
+- Customer authentication and server-side ticket history synchronization.
 
 ## Security Notes
 
