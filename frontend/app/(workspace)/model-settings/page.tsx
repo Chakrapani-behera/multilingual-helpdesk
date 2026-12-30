@@ -8,10 +8,36 @@ import type {
   ModelEndpointUpdate,
   ModelEndpointResponse,
   ModelConnectionTestResponse,
+  AIProvider,
 } from "@/types/model-settings";
 
+const PROVIDERS: {
+  value: AIProvider;
+  label: string;
+  baseUrl: string;
+}[] = [
+  {
+    value: "groq",
+    label: "Groq",
+    baseUrl: "https://api.groq.com/openai/v1",
+  },
+  {
+    value: "openrouter",
+    label: "OpenRouter",
+    baseUrl: "https://openrouter.ai/api/v1",
+  },
+  {
+    value: "nvidia_nim",
+    label: "NVIDIA NIM",
+    baseUrl: "https://integrate.api.nvidia.com/v1",
+  },
+];
+
 export default function ModelSettingsPage() {
-  const [provider, setProvider] = useState("groq");
+  const [provider, setProvider] = useState<AIProvider>("groq");
+  const [originalProvider, setOriginalProvider] =
+    useState<AIProvider>("groq");
+
   const [modelName, setModelName] = useState("");
   const [baseUrl, setBaseUrl] = useState("");
   const [apiKey, setApiKey] = useState("");
@@ -24,6 +50,9 @@ export default function ModelSettingsPage() {
   const [error, setError] = useState("");
   const [success, setSuccess] = useState("");
   const [testResult, setTestResult] = useState("");
+
+  const needsNewApiKey =
+    !configured || provider !== originalProvider;
 
   useEffect(() => {
     loadSettings();
@@ -38,13 +67,18 @@ export default function ModelSettingsPage() {
         "/api/admin/model-settings/"
       );
 
-      setProvider(data.provider);
+      const savedProvider = data.provider as AIProvider;
+
+      setProvider(savedProvider);
+      setOriginalProvider(savedProvider);
       setModelName(data.model_name);
       setBaseUrl(data.base_url ?? "");
       setConfigured(data.api_key_configured);
     } catch (err) {
       const message =
-        err instanceof Error ? err.message : "Failed to load model settings.";
+        err instanceof Error
+          ? err.message
+          : "Failed to load model settings.";
 
       if (message.includes("Model settings not configured")) {
         setConfigured(false);
@@ -54,6 +88,25 @@ export default function ModelSettingsPage() {
     } finally {
       setLoading(false);
     }
+  }
+
+  function handleProviderChange(value: AIProvider) {
+    setProvider(value);
+
+    const selectedProvider = PROVIDERS.find(
+      (item) => item.value === value
+    );
+
+    if (selectedProvider) {
+      setBaseUrl(selectedProvider.baseUrl);
+    }
+
+    // Avoid accidentally using a key entered for another provider.
+    setApiKey("");
+
+    setError("");
+    setSuccess("");
+    setTestResult("");
   }
 
   async function handleSave(e: React.FormEvent<HTMLFormElement>) {
@@ -66,7 +119,7 @@ export default function ModelSettingsPage() {
       setTestResult("");
 
       const payload: ModelEndpointUpdate = {
-        provider: provider.trim(),
+        provider,
         model_name: modelName.trim(),
         base_url: baseUrl.trim() || null,
       };
@@ -75,8 +128,10 @@ export default function ModelSettingsPage() {
         payload.api_key = apiKey.trim();
       }
 
-      if (!configured && !payload.api_key) {
-        setError("API key is required for initial configuration.");
+      if (needsNewApiKey && !payload.api_key) {
+        setError(
+          "A new API key is required when configuring or switching providers."
+        );
         return;
       }
 
@@ -88,8 +143,11 @@ export default function ModelSettingsPage() {
         }
       );
 
+      const savedProvider = data.provider as AIProvider;
+
       setConfigured(data.api_key_configured);
-      setProvider(data.provider);
+      setProvider(savedProvider);
+      setOriginalProvider(savedProvider);
       setModelName(data.model_name);
       setBaseUrl(data.base_url ?? "");
       setApiKey("");
@@ -146,11 +204,10 @@ export default function ModelSettingsPage() {
   }
 
   return (
-    <div className="min-h-screen bg-slate-100 p-6">
+    <div className="min-h-screen bg-slate-100 p-4 sm:p-6">
       <div className="mx-auto max-w-4xl">
-
         <div className="mb-6">
-          <h1 className="text-2xl font-bold text-slate-800">
+          <h1 className="text-xl font-bold text-slate-800 sm:text-2xl">
             AI Model Settings
           </h1>
 
@@ -160,9 +217,8 @@ export default function ModelSettingsPage() {
           </p>
         </div>
 
-        <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-
-          <div className="mb-6 flex items-center justify-between">
+        <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6">
+          <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
             <h2 className="text-lg font-semibold text-slate-800">
               Model Configuration
             </h2>
@@ -179,22 +235,29 @@ export default function ModelSettingsPage() {
           </div>
 
           <form onSubmit={handleSave} className="space-y-5">
-
             <div>
               <label className="mb-1 block text-sm font-medium text-slate-700">
-                Provider
+                AI Provider
               </label>
 
-              <input
-                type="text"
+              <select
                 value={provider}
-                onChange={(e) => setProvider(e.target.value)}
-                minLength={2}
-                maxLength={50}
+                onChange={(e) =>
+                  handleProviderChange(e.target.value as AIProvider)
+                }
                 required
                 className={inputClass}
-                placeholder="groq"
-              />
+              >
+                {PROVIDERS.map((item) => (
+                  <option key={item.value} value={item.value}>
+                    {item.label}
+                  </option>
+                ))}
+              </select>
+
+              <p className="mt-1 text-xs text-slate-500">
+                Select the AI provider you want to use.
+              </p>
             </div>
 
             <div>
@@ -210,8 +273,12 @@ export default function ModelSettingsPage() {
                 maxLength={100}
                 required
                 className={inputClass}
-                placeholder="Enter model name"
+                placeholder="Enter the model identifier from your provider"
               />
+
+              <p className="mt-1 text-xs text-slate-500">
+                Enter a model identifier supported by the selected provider.
+              </p>
             </div>
 
             <div>
@@ -226,14 +293,19 @@ export default function ModelSettingsPage() {
                 onChange={(e) => setBaseUrl(e.target.value)}
                 maxLength={500}
                 className={inputClass}
-                placeholder="https://api.groq.com/openai/v1"
+                placeholder="Provider API endpoint"
               />
+
+              <p className="mt-1 text-xs text-slate-500">
+                Automatically populated when you select a provider.
+                Change only if you use a custom endpoint.
+              </p>
             </div>
 
             <div>
               <label className="mb-1 block text-sm font-medium text-slate-700">
                 API Key
-                {!configured && (
+                {needsNewApiKey && (
                   <span className="ml-1 text-red-500">*</span>
                 )}
               </label>
@@ -243,25 +315,36 @@ export default function ModelSettingsPage() {
                 value={apiKey}
                 onChange={(e) => setApiKey(e.target.value)}
                 minLength={10}
-                required={!configured}
+                required={needsNewApiKey}
+                autoComplete="new-password"
                 className={inputClass}
                 placeholder={
-                  configured
-                    ? "Enter a new key only if you want to replace it"
-                    : "Enter your API key"
+                  needsNewApiKey
+                    ? "Enter your API key for this provider"
+                    : "Enter a new key only if you want to replace it"
                 }
               />
 
-              {configured && (
+              {!needsNewApiKey && (
                 <p className="mt-1 text-xs text-green-600">
                   An API key is already configured. Leave this field
                   empty to keep the existing key.
                 </p>
               )}
+
+              {provider !== originalProvider && (
+                <p className="mt-1 text-xs text-amber-600">
+                  Switching providers requires a new API key.
+                </p>
+              )}
+
+              <p className="mt-1 text-xs text-slate-500">
+                Your API key is stored encrypted by the backend.
+              </p>
             </div>
 
             {error && (
-              <div className="rounded-lg bg-red-50 p-3 text-sm text-red-600">
+              <div className="rounded-lg bg-red-50 p-3 text-sm text-red-600 break-words">
                 {error}
               </div>
             )}
@@ -278,13 +361,17 @@ export default function ModelSettingsPage() {
               </div>
             )}
 
-            <div className="flex flex-wrap justify-end gap-3 pt-3">
-
+            <div className="flex flex-col gap-3 pt-3 sm:flex-row sm:justify-end">
               <button
                 type="button"
                 onClick={handleTestConnection}
-                disabled={!configured || saving || testing}
-                className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-50"
+                disabled={
+                  !configured ||
+                  provider !== originalProvider ||
+                  saving ||
+                  testing
+                }
+                className="w-full rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-50 sm:w-auto"
               >
                 {testing ? "Testing..." : "Test Connection"}
               </button>
@@ -292,11 +379,10 @@ export default function ModelSettingsPage() {
               <button
                 type="submit"
                 disabled={saving || testing}
-                className="rounded-lg bg-blue-600 px-5 py-2 text-sm font-medium text-white hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-50"
+                className="w-full rounded-lg bg-blue-600 px-5 py-2 text-sm font-medium text-white hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-50 sm:w-auto"
               >
                 {saving ? "Saving..." : "Save Settings"}
               </button>
-
             </div>
           </form>
         </div>

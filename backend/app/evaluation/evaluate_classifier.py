@@ -1,6 +1,7 @@
 import asyncio
 import logging
-import groq
+
+from openai import RateLimitError
 
 from app.database.connection import get_db
 from app.database.models import Ticket, Message
@@ -71,8 +72,8 @@ async def evaluate_classifier():
                 ticket.classification_attempts += 1
                 db.commit()
 
-                # Call Groq classification service
-                result = await classify_ticket(message.content,db)
+                # Call AI provider classification service
+                result = await classify_ticket(message.content, db)
 
                 # Validate result
                 required_fields = [
@@ -113,8 +114,8 @@ async def evaluate_classifier():
                     f"Urgency: {result['urgency']}"
                 )
 
-            # Handle Groq rate limit separately
-            except groq.RateLimitError as exc:
+            # Handle AI provider rate limit separately
+            except RateLimitError as exc:
 
                 db.rollback()
 
@@ -140,14 +141,14 @@ async def evaluate_classifier():
                 rate_limited = True
 
                 logger.warning(
-                    "Groq rate limit reached while processing %s",
+                    "AI provider rate limit reached while processing %s",
                     ticket_number
                 )
 
                 print(
                     f"[{index + 1}/{total}] "
                     f"{ticket_number} SKIPPED: "
-                    "Groq rate limit reached."
+                    "AI provider rate limit reached."
                 )
 
                 print(

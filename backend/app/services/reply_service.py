@@ -10,21 +10,28 @@ async def generate_reply(
     conversation: list[dict],
     db
 ) -> str:
-    client, model_name = get_model_client(db)
-    language_names = {
-        "english": "English",
-        "hindi": "Hindi",
-        "bangla": "Bangla"
-    }
+    client = None
 
-    target_language = language_names.get(language, "the customer's language")
+    try:
+        client, model_name = get_model_client(db)
 
-    conversation_text = "\n".join(
-        f"{message['sender']}: {message['content']}"
-        for message in conversation
-    )
+        language_names = {
+            "english": "English",
+            "hindi": "Hindi",
+            "bangla": "Bangla"
+        }
 
-    system_prompt = f"""
+        target_language = language_names.get(
+            language,
+            "the customer's language"
+        )
+
+        conversation_text = "\n".join(
+            f"{message['sender']}: {message['content']}"
+            for message in conversation
+        )
+
+        system_prompt = f"""
 You are a helpful customer support assistant.
 
 Write a professional, polite, and concise reply to the customer.
@@ -42,13 +49,13 @@ Rules:
 10. Do not include a signature unless explicitly requested.
 """
 
-    try:
         logger.info(
             "AI reply generation started: language=%s messages=%s model=%s",
             language,
             len(conversation),
             model_name,
         )
+
         response = await client.chat.completions.create(
             model=model_name,
             messages=[
@@ -69,12 +76,23 @@ Rules:
         draft = response.choices[0].message.content
 
         if not draft or not draft.strip():
-            logger.warning("Groq returned an empty reply draft")
-            raise ValueError("Groq returned an empty reply")
+            logger.warning("AI provider returned an empty reply draft")
+            raise ValueError("AI provider returned an empty reply")
 
-        logger.info("AI reply generation completed: language=%s", language)
+        logger.info(
+            "AI reply generation completed: language=%s",
+            language
+        )
+
         return draft.strip()
 
     except Exception as exc:
-        logger.error("AI reply generation failed: %s", type(exc).__name__)
+        logger.error(
+            "AI reply generation failed: %s",
+            type(exc).__name__
+        )
         raise
+
+    finally:
+        if client:
+            await client.close()

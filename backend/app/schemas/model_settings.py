@@ -1,8 +1,10 @@
+from typing import Literal
+
 from pydantic import BaseModel, Field, ConfigDict
 
 
 class ModelEndpointUpdate(BaseModel):
-    provider: str = Field(default="groq", min_length=2, max_length=50)
+    provider: Literal["groq", "openrouter", "nvidia_nim"] = "groq"
 
     model_name: str = Field(min_length=2, max_length=100)
 

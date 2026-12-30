@@ -3,27 +3,21 @@ import os
 from pathlib import Path
 from dotenv import load_dotenv
 
-# Locate backend/.env
 BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / ".env")
 
 logger = logging.getLogger(__name__)
 
+# Optional fallback provider configuration.
+# Reviewers can configure OpenRouter or NVIDIA NIM through the UI.
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 GROQ_MODEL = os.getenv("GROQ_MODEL")
 
-if not GROQ_API_KEY:
-    logger.error("Configuration error: GROQ_API_KEY is missing from .env")
-    raise ValueError("GROQ_API_KEY is missing from .env")
-
-if not GROQ_MODEL:
-    logger.error("Configuration error: GROQ_MODEL is missing from .env")
-    raise ValueError("GROQ_MODEL is missing from .env")
-
+# Required for encrypting API keys stored in the database.
 SETTINGS_ENCRYPTION_KEY = os.getenv("SETTINGS_ENCRYPTION_KEY")
 
 if not SETTINGS_ENCRYPTION_KEY:
-    logger.error("Configuration error: SETTINGS_ENCRYPTION_KEY is missing from .env")
+    logger.error("Configuration error: SETTINGS_ENCRYPTION_KEY is missing")
     raise ValueError("SETTINGS_ENCRYPTION_KEY is missing from .env")
 
 

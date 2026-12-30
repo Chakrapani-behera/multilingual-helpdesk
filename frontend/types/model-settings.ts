@@ -1,5 +1,7 @@
+export type AIProvider = "groq" | "openrouter" | "nvidia_nim";
+
 export interface ModelEndpointUpdate {
-  provider: string;
+  provider: AIProvider;
   model_name: string;
   base_url: string | null;
   api_key?: string;

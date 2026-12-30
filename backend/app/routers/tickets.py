@@ -1,7 +1,7 @@
 import asyncio
 import logging
 
-import groq
+from openai import APIConnectionError, APIStatusError, RateLimitError
 from fastapi import APIRouter, Depends, HTTPException, Query,Request
 from sqlalchemy.orm import Session, joinedload, selectinload
 from datetime import datetime, timezone
@@ -47,18 +47,25 @@ MAX_ATTEMPTS = 3
 
 
 def is_daily_quota_error(exc):
-    """Check whether the daily Groq request quota is exhausted."""
-    if isinstance(exc, groq.RateLimitError):
+    """Check whether the AI provider's daily request quota is exhausted."""
+
+    if isinstance(exc, RateLimitError):
         error_message = str(exc).lower()
-        return "requests per day" in error_message or "(rpd)" in error_message
+
+        return (
+            "requests per day" in error_message
+            or "(rpd)" in error_message
+            or "daily quota" in error_message
+            or "quota exceeded" in error_message
+        )
 
     return False
 
 
 def is_retryable_error(exc):
-    """Determine whether a Groq error should be retried."""
+    """Determine whether an AI provider error should be retried."""
 
-    if isinstance(exc, groq.APIConnectionError):
+    if isinstance(exc, APIConnectionError):
         return True
 
     # Do not retry when the daily quota is exhausted.
@@ -66,11 +73,11 @@ def is_retryable_error(exc):
         return False
 
     # Retry temporary rate-limit errors.
-    if isinstance(exc, groq.RateLimitError):
+    if isinstance(exc, RateLimitError):
         return True
 
     # Retry server-side errors.
-    if isinstance(exc, groq.APIStatusError):
+    if isinstance(exc, APIStatusError):
         return exc.status_code >= 500
 
     return False
@@ -79,13 +86,13 @@ def is_retryable_error(exc):
 def get_retry_delay(exc, attempt):
     """Calculate the delay before retrying."""
 
-    if isinstance(exc, groq.APIStatusError):
+    if isinstance(exc, APIStatusError):
         retry_after = exc.response.headers.get("retry-after")
 
         if retry_after:
             try:
                 return float(retry_after)
-            except ValueError:
+            except (ValueError, TypeError):
                 pass
 
     # Exponential backoff: 5, 10, 20 seconds.
