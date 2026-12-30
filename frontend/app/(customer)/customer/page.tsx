@@ -38,8 +38,7 @@ const steps = [
   {
     number: "01",
     title: "Submit your issue",
-    description:
-      "Describe your problem using your preferred language.",
+    description: "Describe your problem using your preferred language.",
   },
   {
     number: "02",
@@ -58,6 +57,25 @@ const steps = [
 export default function CustomerPortalPage() {
   return (
     <main className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
+      {/* Navigation Bar */}
+      <nav className="relative z-10 border-b border-slate-200 bg-white">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+          <Link
+            href="/"
+            className="text-lg font-bold tracking-tight text-slate-900 sm:text-xl"
+          >
+            Multilingual <span className="text-blue-600">Helpdesk</span>
+          </Link>
+
+          <Link
+            href="/dashboard"
+            className="inline-flex items-center justify-center rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 sm:px-5"
+          >
+            Staff Portal →
+          </Link>
+        </div>
+      </nav>
+
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-white">
         <div className="pointer-events-none absolute -right-20 -top-24 h-72 w-72 rounded-full bg-blue-100/60 blur-3xl" />
@@ -185,7 +203,7 @@ export default function CustomerPortalPage() {
 
       {/* Footer */}
       <footer className="mt-auto bg-slate-900">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 px-4 py-7 text-center sm:flex-row sm:px-6 sm:text-left lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 py-7 text-center sm:flex-row sm:px-6 sm:text-left lg:px-8">
           <div>
             <p className="font-semibold text-white">
               Multilingual Helpdesk
@@ -196,18 +214,9 @@ export default function CustomerPortalPage() {
             </p>
           </div>
 
-          <div className="flex flex-col items-center gap-3 sm:flex-row sm:gap-6">
-            <Link
-              href="/dashboard"
-              className="inline-flex items-center justify-center rounded-lg border border-slate-600 px-4 py-2 text-sm font-medium text-slate-200 transition hover:border-blue-400 hover:bg-slate-800 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
-            >
-              Go to Dashboard →
-            </Link>
-
-            <p className="text-xs text-slate-400">
-              © {new Date().getFullYear()} Multilingual Helpdesk. All rights reserved.
-            </p>
-          </div>
+          <p className="text-xs text-slate-400">
+            © {new Date().getFullYear()} Multilingual Helpdesk. All rights reserved.
+          </p>
         </div>
       </footer>
     </main>
